@@ -1,0 +1,47 @@
+{
+  "complexity": [
+    1.0
+  ],
+  "fit_seconds_new": 0.2318381999994017,
+  "folds": [
+    {
+      "complexity": [
+        1.0
+      ],
+      "converged": true,
+      "fit_seconds": 0.07630179999978282,
+      "iterations": [
+        14
+      ],
+      "preprocessing_train_only": true,
+      "warnings": []
+    },
+    {
+      "complexity": [
+        1.0
+      ],
+      "converged": true,
+      "fit_seconds": 0.0751165999990917,
+      "iterations": [
+        14
+      ],
+      "preprocessing_train_only": true,
+      "warnings": []
+    },
+    {
+      "complexity": [
+        1.0
+      ],
+      "converged": true,
+      "fit_seconds": 0.08041980000052718,
+      "iterations": [
+        16
+      ],
+      "preprocessing_train_only": true,
+      "warnings": []
+    }
+  ],
+  "new_fits": 3,
+  "probabilities_reproduced": "EXACT",
+  "reason": "exact complexity tie with historical checkpoint"
+}

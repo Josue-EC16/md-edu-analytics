@@ -1,0 +1,40 @@
+{
+  "approved_classifier_final_refits": 0,
+  "arbol": "No aprobado",
+  "config_evaluations_completed": 2880,
+  "config_evaluations_pending": 0,
+  "decision": "Sin mejora aceptable bajo los criterios establecidos.",
+  "decision_policies": 178560,
+  "elapsed_scope": "protocol creation to formal closure; includes implementation, review, interruptions and verification; not pure compute time",
+  "elapsed_wall_to_formal_closure_seconds": 2759.894246339798,
+  "experiment_id": "ac56acd954f89171",
+  "external_confirmation": "Confirmación externa independiente pendiente.",
+  "finished_utc": "2026-12-01T05:45:42.524288+00:00",
+  "historical_experiment_preserved": {
+    "all_original_hashes_verified": 1698,
+    "legacy_verifier_context": "old full verifier depends on old README; old audit records retained, current verifier uses snapshots",
+    "old_verdict_unchanged": true,
+    "original_manifest_sha256": "a268032c5ce1124d4b0892cf1c409e887566ccc0fffb47237f33155ad9306729",
+    "original_paths": 1694,
+    "preserved_snapshot_paths": 4
+  },
+  "institutional_use": false,
+  "iteration": 2,
+  "kmeans": "Aprobado con restricciones descriptivas",
+  "logistica": "No aprobado",
+  "model_reload_independent_process": "EXACT",
+  "new_classifier_fits": 7257,
+  "new_kmeans_fits": 0,
+  "new_random_forest_fits": 0,
+  "notebook_code_cells": 14,
+  "notebook_root_phase_folder_clean_copy": "PASS",
+  "original_kpi_high_percent": 24.974,
+  "phase": 5,
+  "phase6": "Specified; descriptive and experimental scope only; no approved predictive classifiers; no dashboard implemented",
+  "reused_classifier_fits": 1452,
+  "status": "COMPLETA: ejecutada, verificada y cerrada académicamente",
+  "unique_parameter_configurations": {
+    "arbol": 231,
+    "logistica": 140
+  }
+}

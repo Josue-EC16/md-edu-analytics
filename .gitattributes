@@ -4,6 +4,12 @@
 
 *.py text eol=lf
 *.js text eol=lf
+*.css text eol=lf
+*.ps1 text eol=lf
+*.sh text eol=lf
+*.example text eol=lf
+Dockerfile text eol=lf
+Dockerfile.dockerignore text eol=lf
 *.ipynb text eol=lf
 *.md text eol=lf
 *.csv text eol=lf
@@ -17,6 +23,14 @@
 *.jpg binary
 *.jpeg binary
 *.gif binary
+*.webp binary
 *.pdf binary
 *.zip binary
 *.joblib binary
+*.npz binary
+
+# Evidencia de despliegue archivada con huellas sobre los bytes originales.
+wrangler/06_DESPLIEGUE/artefactos/navegador.json -text !eol
+wrangler/06_DESPLIEGUE/artefactos/verificacion.json -text !eol
+wrangler/06_DESPLIEGUE/artefactos/cierre_20261202/navegador/navegador.json -text !eol
+wrangler/06_DESPLIEGUE/historico/primera_entrega_local/01_despliegue.ipynb -text !eol

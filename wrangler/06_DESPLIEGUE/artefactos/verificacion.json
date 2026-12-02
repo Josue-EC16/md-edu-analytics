@@ -1,0 +1,126 @@
+{
+  "timestamp": "2026-12-02T13:57:54.000146+00:00",
+  "status": "pass",
+  "python": "3.10.6",
+  "health": {
+    "status": "ok",
+    "models": {
+      "tree": true,
+      "logistic": true
+    },
+    "mode": "academic"
+  },
+  "kpi": 24.974,
+  "phases": {
+    "1": "evidencia histórica",
+    "2": "evidencia histórica",
+    "3": "evidencia histórica",
+    "4": "evidencia histórica",
+    "5": "evidencia histórica",
+    "6": "verificada localmente"
+  },
+  "pytest": {
+    "returncode": 0,
+    "result": "...............................                                          [100%]\n============================== warnings summary ===============================\n.venv\\lib\\site-packages\\fastapi\\testclient.py:1\n  C:\\md-edu-analytics\\.venv\\lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n31 passed, 1 warning in 11.25s\n",
+    "stderr": ""
+  },
+  "dependencies": {
+    "returncode": 0,
+    "result": "No broken requirements found.\n"
+  },
+  "history": {
+    "4eed4b60785c35d4": {
+      "entries": 1698,
+      "manifest_sha256": "a268032c5ce1124d4b0892cf1c409e887566ccc0fffb47237f33155ad9306729",
+      "errors": []
+    },
+    "ac56acd954f89171": {
+      "entries": 9031,
+      "manifest_sha256": "2da4196f8dd13ab94532a0c7f55fc38dcedbd778212b86de3e2baf013f583ceb",
+      "errors": []
+    }
+  },
+  "kmeans_assignments_match": true,
+  "browser": {
+    "status": "pass",
+    "modules": [
+      "inicio",
+      "explorar",
+      "segmentos",
+      "arbol",
+      "logistica",
+      "simulador",
+      "perfiles",
+      "evaluacion",
+      "recomendaciones",
+      "exportar",
+      "metodologia",
+      "acerca"
+    ],
+    "viewports": [
+      1920,
+      1366,
+      1024,
+      768,
+      390
+    ],
+    "external_requests": [],
+    "console_errors": [],
+    "flows": [
+      "exploración",
+      "filtros",
+      "recomendaciones",
+      "ejemplos",
+      "manual",
+      "CSV",
+      "descarga CSV",
+      "reporte HTML",
+      "estático bajo subdirectorio"
+    ],
+    "artifacts": [
+      "dashboard-1366.png",
+      "dashboard-390.png",
+      "simulador.png"
+    ]
+  },
+  "phase3_and_source_integrity": {
+    "train.csv": true,
+    "validation.csv": true,
+    "test.csv": true,
+    "variables.csv": true,
+    "decisiones_limpieza.csv": true,
+    "preprocesamiento.py": true,
+    "INSTRUCCIONES_FASE4.md": true,
+    "requirements_preparacion.txt": true,
+    "ai_student_impact_dataset (1).csv": true
+  },
+  "resources_sha256": {
+    "LogoTipo_EduAnalytics.webp": "d3edb5d9d475026952c74fd8fc051a4e0ae139be20810228723be80e3fee8450",
+    "app/frontend/index.html": "1ccc15d36cd274630ae320ea45d5fc59e75f45cde29c02b0a39ea6f9b93e3e1c",
+    "app/frontend/app.js": "3dcbb2cc0338516b364835a311e963099ae0faaa9859fdbf48c77b0d7fc12d6b",
+    "app/frontend/style.css": "8601556c15c4bba84a58afff933432f09cd2443cb1c8f7d5e8a93a1d875bbec2",
+    "app/frontend/assets/brand.webp": "67cab912162c828c41a63b58cd10be98aae01409e6732139af58c4f7d38dd8d5",
+    "app/frontend/vendor/swagger-ui-bundle.js": "c2e4a9ef08144839ff47c14202063ecfe4e59e70a4e7154a26bd50d880c88ba1",
+    "app/frontend/vendor/swagger-ui.css": "40170f0ee859d17f92131ba707329a88a070e4f66874d11365e9a77d232f6117",
+    "wrangler/06_DESPLIEGUE/artefactos/dashboard-1366.png": "8d8967355c9145e2e43d30ef81fd94553abcda133e5c018016a658e11c9ea80c",
+    "wrangler/06_DESPLIEGUE/artefactos/dashboard-390.png": "f6bf9744536fe21bf2a2428252f929ef5b39da137d96e321d606879e45fa6a40",
+    "wrangler/06_DESPLIEGUE/artefactos/simulador.png": "a17f20f5fcad2f286223c0ee982135c92574f13c92481ebeec6bdd005ac00090",
+    "wrangler/06_DESPLIEGUE/README.md": "e286f3e69a24784d1e178cb42fad8ebf2609dd9b0b0fe8a26056bdfc4fbacbb7",
+    "wrangler/06_DESPLIEGUE/01_despliegue.ipynb": "22d5789a3ad29afd145c13e96cb55dc27ab3a6435ddd14d4543f6aeb930bd993",
+    "wrangler/06_DESPLIEGUE/PLAN_DESPLIEGUE.md": "6ef8a1cb216efc4a11126ea5e0d47b861866020c28ad4c2f5bd51eee5f900c31",
+    "wrangler/06_DESPLIEGUE/PLAN_MANTENIMIENTO.md": "ee5324ad4f58ff6f42b8ec4c593fdba4b3c8493fc39ac254742b0ccfc552c1fe",
+    "wrangler/06_DESPLIEGUE/MANUAL_USUARIO.md": "a8a34ae7183c8fb44b80486e711e6e1f345febdec957df2647b92cc44a9cae77",
+    "wrangler/06_DESPLIEGUE/MANUAL_TECNICO.md": "a03062f1b206f0f69a0b58b66c6db81891c1405ee2a30d570a3967618cfd1814",
+    "wrangler/06_DESPLIEGUE/INFORME_PRUEBAS.md": "2b2ba45ee28bff2e62abadfd51d42663fd4f317dfd43156b4d444110547d984a",
+    "wrangler/06_DESPLIEGUE/INFORME_FASE_6.md": "dd8bb71a03f5527c4412f7351743050ec0b03d9069facda4a5533fc9ea803247",
+    "wrangler/06_DESPLIEGUE/INFORME_FINAL_PROYECTO.md": "6aa112eabdf9a3fbba5b24de24436ded8085895d75efa5e28de96b477d924858",
+    "wrangler/06_DESPLIEGUE/CONCLUSIONES.md": "9d52c3c7308206f7c9ce0c3189d0866858ce249dab3c8feaaf6b815f8a9593d4"
+  },
+  "missing": [],
+  "notebook_executed": true,
+  "warnings": [
+    "Confirmación externa independiente pendiente.",
+    "Clasificadores experimentales.",
+    "Docker y publicación sujetos a un entorno de despliegue posterior."
+  ]
+}

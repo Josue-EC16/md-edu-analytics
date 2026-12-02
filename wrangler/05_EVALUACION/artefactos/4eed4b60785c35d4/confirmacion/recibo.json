@@ -1,0 +1,17 @@
+{
+  "files": {
+    "principal_arbol.joblib": "fd1811354dedc641f995274369a9affcefa08b016285eb7a6f71579784774bb8",
+    "principal_arbol_predicciones.csv": "0316a113d9f32a33a914e926b03b8ab8364d7748ab92f6fb1de64aed3be64a13",
+    "principal_logistica.joblib": "b6f49f11bd854527acd5315e1c8177b976bb049c3ec1dfc881f32d96a4ef7b97",
+    "principal_logistica_predicciones.csv": "f97ef9c4e23a81b67a38d0f4cddb6565963dba66f84479aec98def9df52e6e94",
+    "principal_referencia.joblib": "1921a46f44fe4e33f66f1afb2916b66b2f55ab78293e66089fa125457fb2f6d2",
+    "principal_referencia_predicciones.csv": "1aab1815612322894d3efac3c5245507e9e80b2076a2efce1702a4940ef459f5",
+    "resultados.json": "6976ffdddbf6fa9ca6443df60236ed6e2c1339c0b75e3faf6a100fa57b795fdf",
+    "sensibilidad_arbol.joblib": "bb6b6cc0a11cfe2974c1a04d74a356813c4595c260793febadceb2a1d7b9fa8d",
+    "sensibilidad_arbol_predicciones.csv": "5d887892cd80370304a9f6c9b62122c702bc9e7df0512493b105c38c58631d7c",
+    "sensibilidad_logistica.joblib": "990e9eed0cb03e7fa1b7cdc08da17ca724dd51f472e134a606d1db13256cd2e7",
+    "sensibilidad_logistica_predicciones.csv": "12f98f61b9eedfe9b5e8e424a0b78a1c4061a6569de07a44c6d8eb611a9d41a7",
+    "sensibilidad_referencia.joblib": "8a37451e13b8410b6519ab30bcc625708be0abf0fe484d77878e7d119d879264",
+    "sensibilidad_referencia_predicciones.csv": "4cd67bfac1caf0d0cca7a0231a46879d5bd30b7acc162c27622dedbad85d7ff9"
+  }
+}

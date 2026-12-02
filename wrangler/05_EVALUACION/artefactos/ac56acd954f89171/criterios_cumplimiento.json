@@ -1,0 +1,38 @@
+{
+  "arbol": {
+    "approved_internal": false,
+    "aspirational_targets": {
+      "macro_f1_078": false,
+      "recall_high_085": false
+    },
+    "confirmation": {
+      "macro_f1": false,
+      "precision_high": true,
+      "recall_high": true
+    },
+    "final_inner_feasible": false,
+    "outer": {
+      "macro_f1": false,
+      "precision_high": true,
+      "recall_high": true
+    }
+  },
+  "logistica": {
+    "approved_internal": false,
+    "aspirational_targets": {
+      "macro_f1_078": false,
+      "recall_high_085": false
+    },
+    "confirmation": {
+      "macro_f1": true,
+      "precision_high": false,
+      "recall_high": true
+    },
+    "final_inner_feasible": true,
+    "outer": {
+      "macro_f1": true,
+      "precision_high": true,
+      "recall_high": true
+    }
+  }
+}

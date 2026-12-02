@@ -47,7 +47,7 @@ function environment(html) {
     return { context, nodes, events, alerts, charts, slides };
 }
 (async () => {
-    const report = environment(fs.readFileSync(path.join(root, 'reportes_analisis_dataset_principal.html'), 'utf8'));
+    const report = environment(fs.readFileSync(path.join(root, 'tools', 'reportes_analisis_dataset_principal.html'), 'utf8'));
     const csv = fs.readFileSync(path.join(root, 'dataset/ai_student_impact_dataset (1).csv'), 'utf8');
     const parsed = report.context.parseCSV(csv);
     assert.equal(parsed.data.length, 50000);
@@ -76,7 +76,7 @@ function environment(html) {
     assert.throws(() => report.context.parseCSV(''));
     assert.throws(() => report.context.parseCSV(csv.split('\n').slice(0, -2).join('\n')));
     assert.throws(() => report.context.parseCSV(csv.replace('Student_ID', 'ID')));
-    const presentation = environment(fs.readFileSync(path.join(root, 'presentacion_eduanalytics.html'), 'utf8'));
+    const presentation = environment(fs.readFileSync(path.join(root, 'tools', 'presentacion_eduanalytics_h2.html'), 'utf8'));
     assert(presentation.slides.length > 1);
     presentation.context.showSlide(0);
     assert.equal(presentation.nodes.get('counter').textContent, `1 / ${presentation.slides.length}`);

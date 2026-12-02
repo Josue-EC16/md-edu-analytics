@@ -1,0 +1,67 @@
+{
+  "complexity": null,
+  "config_key": "cbbe4b44afb672b5fd57",
+  "converged": true,
+  "family": "arbol",
+  "fit_seconds_new": 0.0,
+  "folds": [
+    {
+      "fit_seconds": 0.1734612999998717,
+      "fold": 0,
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "16ea70fd11d1b4ff8f4c67c0b9385aca351252ca063ed36b4178525aa40b02ce",
+      "train_rows": 18666,
+      "validation_row_id_sha256": "7b7b2b2ffdc8bd21c4c63dda1fdeb9dd468ce492119ad8e924c8865220f7618d",
+      "validation_rows": 9334
+    },
+    {
+      "fit_seconds": 0.16988299999957235,
+      "fold": 1,
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "caf8e94e0988ca850aef2d3c3f4597e22e7bdb138011283dc02bda6f7cc7664a",
+      "train_rows": 18667,
+      "validation_row_id_sha256": "cdbfd9bc2009feb174a079bd338445886fe2c6c72ead5361af9fcd9a6cdeaa11",
+      "validation_rows": 9333
+    },
+    {
+      "fit_seconds": 0.1749214999999822,
+      "fold": 2,
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "c234c3cb96d85f68af4d2333510c8101686419c8d4ed7530c1140b7f26018e27",
+      "train_rows": 18667,
+      "validation_row_id_sha256": "c58bd95ad7e06112543bdd3c28a0ddd9e0e6a91978b220fcd61b0c4d0c2977e3",
+      "validation_rows": 9333
+    }
+  ],
+  "historical_fit_seconds": 0.5182657999994262,
+  "new_fits": 0,
+  "origin": "wrangler/05_EVALUACION/artefactos/4eed4b60785c35d4/principal/exterior_4/interiores/arbol/13",
+  "origin_receipt_sha256": "14723d514aece72ffffcbc643ebb9e29e95081f5c5483684833b8bfd19e2d3e0",
+  "params": {
+    "ccp_alpha": 0.0001,
+    "class_weight": {
+      "High": 2.0,
+      "Low": 1.0,
+      "Medium": 1.0
+    },
+    "criterion": "entropy",
+    "max_depth": 12,
+    "max_features": null,
+    "min_samples_leaf": 10,
+    "min_samples_split": 2
+  },
+  "positions_sha256": "91c887591d7ecf2b533533d7990692c8c7da14b44e2945d71c9b82f44451df28",
+  "probability_classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "reuse_evidence": "same input hashes, scenario, positions, inner folds, effective pipeline parameters, seed, versions and class order; selection policy differs",
+  "reused": true,
+  "reused_fits": 3,
+  "scenario": "principal",
+  "stage": "exterior_4"
+}

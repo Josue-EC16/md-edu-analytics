@@ -1,158 +1,87 @@
-# EduAnalytics: Análisis de Patrones de Uso de IA Generativa y Riesgo de Burnout Estudiantil
+# EduAnalytics: Análisis de patrones de uso de IA generativa y riesgo de burnout estudiantil
 
-## Presentación del proyecto
+![Logotipo oficial de EduAnalytics](LogoTipo_EduAnalytics.webp)
 
-**Universidad:** Universidad Privada Franz Tamayo (UNIFRANZ)
-
-**Materia:** Minería de Datos
-
-### Integrantes
+**Universidad Privada Franz Tamayo — UNIFRANZ · Minería de Datos · Grupo 5**
 
 - Milenka Melody Chuquimia Osco
 - Edson Teddy Tito Chuquimia
 - Carlos Daniel Valverde Mendoza
-- Alvaro Luis Carlos del Carpio Blanco
-- Marcelo Josue Escobar Chipana
+- Álvaro Luis Carlos del Carpio Blanco
+- Marcelo Josué Escobar Chipana
 
-## Descripción general
+**Objetivo general.** Identificar patrones de uso de IA generativa y hábitos académicos asociados con niveles elevados de riesgo de burnout, para apoyar la detección de perfiles de mayor riesgo y futuras estrategias de uso responsable de IA en estudiantes.
 
-EduAnalytics es un proyecto de minería de datos orientado al análisis de patrones de uso de inteligencia artificial generativa en estudiantes y su relación con variables académicas y de bienestar. Parte de un conjunto de datos obtenido de Kaggle que reúne información sobre uso de IA, hábitos de estudio, rendimiento académico, dependencia percibida, ansiedad, retención de habilidades y nivel de riesgo de burnout.
+La aplicación académica explora asociaciones retrospectivas entre los registros de estudiantes universitarios representados en el CSV. UNIFRANZ corresponde al equipo. La población de procedencia y la fórmula de la etiqueta siguen sin acreditarse. [Objetivo y alcance](docs/INFORMACION_GENERAL_PROYECTO_EDUANALYTICS.md) · [Repositorio oficial](https://github.com/Josue-EC16/md-edu-analytics)
 
-## Qué busca lograr
+## Datos y resultados
 
-El proyecto busca identificar patrones de uso de IA generativa y hábitos académicos asociados con los niveles de riesgo de burnout, para apoyar el análisis de perfiles y futuras estrategias de uso responsable.
+| Datos originales | Resultado |
+|---|---:|
+| Registros y variables | 50.000 × 16 |
+| Etiquetas Low / Medium / High | 16.369 / 21.144 / 12.487 |
+| KPI observado | **24,974 %** |
+| IA semanal media Low / Medium / High | 4,64 / 7,35 / 15,21 h |
+| Entrenamiento / validación / prueba histórica | 35.000 / 7.500 / 7.500 |
 
-El proyecto analiza asociaciones presentes en el dataset; la etiqueta de riesgo de burnout no equivale a un diagnóstico clínico.
+El KPI es `100 × 12.487 / 50.000` y describe etiquetas del CSV. Kaggle registró versión 1 y licencia declarada CC0 en la consulta archivada. [Procedencia](docs/PROCEDENCIA_DATASET.md) · [Diccionario](docs/DICCIONARIO_DATOS.md)
 
-Para más detalles, consultar el [cuaderno de información general del proyecto](docs/notebook_eduanalytics_md.ipynb).
+| Artefacto | Alcance | Evidencia de confirmación interna |
+|---|---|---|
+| Árbol con argmax, Fase 5 I1 | Demostración experimental | F1 macro 0,533385, Precision High 62,24 %, Recall High 52,80 % |
+| Logística `C=1`, peso High×2 y umbral 0,55, Fase 5 I1 | Demostración experimental | F1 macro 0,534326, Precision High 61,48 %, Recall High 53,34 % |
+| K-means, 3 perfiles | Descriptivo con restricciones | Silhouette 0,163155436 en 10.000 registros. El perfil de mayor uso reúne 46,84 % de todos los High. |
 
----
+Los criterios de aceptación predictiva quedaron incumplidos en ambas iteraciones. La optimización de Fase 5 conservó los dictámenes. Random Forest se conserva como comparador histórico. La detección anticipada, la interpretación clínica, la causalidad, la representatividad institucional y la reducción efectiva del burnout quedan sin demostración. La confirmación externa está pendiente. [Evaluación](wrangler/05_EVALUACION/INFORME_FINAL_FASE_5.md)
 
-## Dataset del proyecto
+## Aplicación académica local
 
-El dataset utilizado en este proyecto se encuentra en la carpeta `dataset/` y se llama `ai_student_impact_dataset (1).csv`.
+**Navegador → API FastAPI → CSV y artefactos verificados.** Python 3.10.6, FastAPI, Uvicorn, Pandas, scikit-learn 1.7.2 y Joblib en el backend. HTML, CSS, JavaScript y Plotly local en la interfaz.
 
-- URL: https://www.kaggle.com/datasets/ranaghulamnabi/ai-usage-and-student-academic-performance-analysis
-- Título publicado: **AI Usage & Student Academic Performance Analysis**.
-- Usuario publicador: **ranaghulamnabi**; nombre mostrado: **Coding expert G.N**.
-- Licencia declarada por Kaggle: **CC0: Public Domain**.
-- Versión consultada: **1**, única versión enumerada; nota: `Initial release`.
-- Fecha de creación de esa versión según metadatos: **2026-05-15T18:10:29.143Z**. No es la fecha de descarga del equipo.
-- Archivo contenido en el ZIP: `ai_student_impact_dataset (1).csv`; el ZIP contiene solamente ese CSV.
-
-## Requisitos del Sistema e Instalación Paso a Paso
-
-Para que cualquier persona pueda ejecutar y probar localmente cualquier notebook (`.ipynb`) o script (`.py`) del proyecto, debe seguir estos pasos:
-
-### 1. Requisitos Previos (Software a Instalar)
-
-- **Python:** Versión auditada y recomendada **Python 3.10.6** (compatible con Python 3.10.x). Verificar con:
-  ```powershell
-  python --version
-  ```
-- **Git:** Para clonar el repositorio y respetar los finales de línea configurados en `.gitattributes`.
-- **Editor / IDE:** [Visual Studio Code](https://code.visualstudio.com/) con la extensión de **Python** y **Jupyter**, o en su defecto **JupyterLab** / **Jupyter Notebook**.
-
----
-
-### 2. Pasos de Instalación y Configuración del Entorno
-
-#### Paso 1: Abrir la terminal en la raíz del proyecto
-
-Abrir PowerShell o CMD (en Windows) o la terminal (en Linux/macOS) en la carpeta raíz del repositorio (`md-edu-analytics`).
-
-#### Paso 2: Crear el entorno virtual aislado (`.venv`)
-
-- **Windows (PowerShell / CMD):**
-  ```powershell
-  python -m venv .venv
-  ```
-- **Linux / macOS:**
-  ```bash
-  python3 -m venv .venv
-  ```
-
-#### Paso 3: Activar el entorno virtual
-
-- **Windows (PowerShell):**
-  ```powershell
-  .venv\Scripts\Activate.ps1
-  ```
-  _(Si PowerShell bloquea la ejecución de scripts, ejecutar previamente: `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`)_
-- **Windows (CMD):**
-  ```cmd
-  .venv\Scripts\activate.bat
-  ```
-- **Linux / macOS:**
-  ```bash
-  source .venv/bin/activate
-  ```
-
-#### Paso 4: Instalar las dependencias del proyecto
-
-Actualizar pip e instalar los paquetes fijados en `requirements.txt`:
+Los doce módulos son dashboard, exploración, análisis segmentado, árbol de decisión, regresión logística, simulador, K-means, evaluación, recomendaciones, exportación, metodología y Acerca del proyecto.
 
 ```powershell
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
+python -m venv .venv
+$py = ".\.venv\Scripts\python.exe"
+& $py -m pip install -r requirements.txt
+& $py -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
-_(Opcional para reproducción estricta byte a byte: usar `requirements-lock.txt` con las 66 dependencias exactas: `python -m pip install -r requirements-lock.txt`)_
-
-#### Paso 5: Comprobar la integridad de la instalación
-
-Verificar que no existan conflictos de paquetes ejecutando:
+Abrir [localhost:8000](http://localhost:8000) o [Swagger local](http://localhost:8000/docs) tras iniciar la aplicación. En Linux/macOS se usa `.venv/bin/python`. La demo estática conserva la narrativa y los resultados descriptivos e indica cuándo una operación requiere FastAPI.
 
 ```powershell
-pip check
+& $py deployment/build_static_demo.py --output .cache/pages/eduanalytics
+& $py -m http.server 8001 --bind 127.0.0.1 --directory .cache/pages
 ```
 
-_(Debe responder: `No broken requirements found.`)_
+Abrir [demo bajo subdirectorio](http://localhost:8001/eduanalytics/). La preparación de la distribución no implica publicación en Internet. [Preparación de alojamiento](deployment/README.md)
 
-#### Paso 6: Registrar el kernel para Jupyter y VS Code
-
-Para que VS Code o Jupyter reconozcan el entorno con el nombre oficial del proyecto:
+## Pruebas y verificación
 
 ```powershell
-python -m ipykernel install --user --name eduanalytics-py3106 --display-name "EduAnalytics (Python 3.10.6)"
+& $py -m pytest -q
+& $py tools/verificar_integridad.py historico
+& $py tools/probar_navegador_despliegue.py --output .cache/qa/navegador
+& $py tools/verificar_despliegue.py --browser .cache/qa/navegador/navegador.json --output .cache/qa/verificacion.json
 ```
 
----
+Usa un destino nuevo por ejecución. El verificador histórico contrasta las revisiones originales y sus manifiestos. El verificador vigente comprueba el entorno, la inferencia congelada y una corrida de navegador ligada a las huellas del código y sus entradas. [Entorno reproducible](docs/ENTORNO_PROYECTO.md)
 
-## Cómo Ejecutar y Probar el Proyecto
+![Dashboard vigente en Chromium](wrangler/06_DESPLIEGUE/artefactos/cierre_20261202/navegador/inicio-1366.png)
+![Iteraciones de CRISP-DM en Chromium](wrangler/06_DESPLIEGUE/artefactos/cierre_20261202/navegador/metodologia-1366.png)
 
-### A. Para Ejecutar Notebooks (`.ipynb`)
+## Índice documental
 
-1. Abrir VS Code o ejecutar `jupyter notebook`.
-2. Abrir cualquier cuaderno del repositorio:
-   - **Cuaderno Maestro de Referencia (CRISP-DM Fases 1 a 4):** [`docs/notebook_eduanalytics_md.ipynb`](docs/notebook_eduanalytics_md.ipynb).
-   - **Entregables Autónomos (100% aislados):** En la carpeta [`ENTREGABLES/`](ENTREGABLES/):
-     - [`edu_analitycs_arbol_d_cl.ipynb`](ENTREGABLES/edu_analitycs_arbol_d_cl.ipynb) (Árbol de Decisión CART).
-     - [`edu_analitycs_Regresion_L.ipynb`](ENTREGABLES/edu_analitycs_Regresion_L.ipynb) (Regresión Logística Multinomial).
-     - [`evaluacion1_grupal_proyecto_crisp_autonomo.ipynb`](ENTREGABLES/evaluacion1_grupal_proyecto_crisp_autonomo.ipynb) (CRISP-DM Fases 1 a 4).
-   - **Flujo Modular de Wrangler:** En [`wrangler/`](wrangler/) (`01_entendimiento_negocio`, `02_comprension_datos_eda`, `03_preparacion_datos`, `04_MODELADO/`).
-3. En la esquina superior derecha del notebook, seleccionar el kernel: **EduAnalytics (Python 3.10.6)** o el intérprete `.venv`.
-4. Seleccionar **Restart Kernel and Run All** (Reiniciar y ejecutar todo).
+| Fase | Fuente canónica | Estado |
+|---|---|---|
+| 1. Negocio | [Cuaderno de negocio](wrangler/01_ENTENDIMIENTO_NEGOCIO/01_entendimiento_negocio.ipynb) | Alcance, problema, objetivos e indicador establecidos |
+| 2. Datos | [EDA](wrangler/02_COMPRENSION_DATOS/02_comprension_datos_eda.ipynb) | Calidad, distribuciones y asociaciones |
+| 3. Preparación | [Cuaderno](wrangler/03_PREPARACION_DATOS/03_preparacion_datos.ipynb) y [manifiesto](wrangler/03_PREPARACION_DATOS/artefactos/manifest.json) | Datos, particiones y predictores congelados |
+| 4. Modelado | [Informe](wrangler/04_MODELADO/INFORME_FASE4_MODELADO.md) y [selección](wrangler/04_MODELADO/05_comparacion_y_seleccion.ipynb) | Comparación y prueba interna histórica |
+| 5. Evaluación | [Informe consolidado](wrangler/05_EVALUACION/INFORME_FINAL_FASE_5.md) y [notebook de iteración 2](wrangler/05_EVALUACION/06_segunda_optimizacion.ipynb) | Dos iteraciones, dictámenes y perfiles |
+| 6. Despliegue | [Guía, manuales y evidencias](wrangler/06_DESPLIEGUE/README.md) y [notebook](wrangler/06_DESPLIEGUE/01_despliegue.ipynb) | Aplicación académica local y demo estática |
 
-### B. Para Ejecutar Scripts de Automatización y Modelado (`.py`)
-
-Con el entorno virtual activado:
-
-- **Auditoría general de Fases 1, 2 y 3:**
-  ```powershell
-  python tools/verificar_proyecto.py
-  ```
-- **Automatización del Modelado (Fase 4):**
-  ```powershell
-  python tools/ejecutar_modelado.py comparar
-  python tools/verificar_modelado.py
-  ```
-
----
-
-## Documentación Complementaria
-
-- [Cuaderno Maestro de Referencia (CRISP-DM Fases 1 a 4)](docs/notebook_eduanalytics_md.ipynb)
-- [Diccionario de Variables y Datos](docs/DICCIONARIO_DATOS.md)
-- [Verificación y Auditoría de Fases 1, 2 y 3](docs/VERIFICACION_FASES_1_2_3.md)
-- [Manual de Modelado y Protocolo Experimental (Fase 4)](wrangler/04_MODELADO/README_FASE4.md)
+- **Vigentes.** [Informe final del proyecto](wrangler/06_DESPLIEGUE/INFORME_FINAL_PROYECTO.md), [correcciones y seguimiento](INFORME_CORRECCIONES_Y_ALINEACION_EDUANALYTICS.md), [verificación final](INFORME_VERIFICACION_FINAL_EDUANALYTICS.md) y [acta](ACTA_CIERRE_PROYECTO_EDUANALYTICS.md).
+- **Complementarios para presentación.** [Cuaderno maestro](docs/notebook_eduanalytics_md.ipynb), [síntesis grupal](ENTREGABLES/h3_03_evaluacion1_grupal_proyecto_crisp_presentacion.ipynb), [árbol](ENTREGABLES/edu_analitycs_arbol_decision_clasificacion_presentacion.ipynb), [logística](ENTREGABLES/edu_analitycs_Regresion_Logistica_presentacion.ipynb) y [segmentación](edu_analitycs_clusterizacion_kmeans.ipynb).
+- **Históricos.** Los cuadernos grupales sin sufijo `_presentacion` preservan su redacción original. El [reporte HTML didáctico](tools/reportes_analisis_dataset_principal.html) requiere Internet para algunas bibliotecas y fuentes. La aplicación principal opera con recursos locales.
+- **Instantáneas de reproducción.** Los directorios `historico/` y `publicacion/` conservan cortes parciales. [Contexto, fuentes canónicas y referencias archivadas](wrangler/06_DESPLIEGUE/INFORME_FINAL_PROYECTO.md) · [Auditoría original](INFORME_AUDITORIA_INTEGRAL_EDUANALYTICS.md)
