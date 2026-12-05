@@ -1,2 +1,0 @@
-# Python 3.10.6; mismas versiones que el entorno principal.
--r ../../../requirements.txt
