@@ -1,0 +1,10 @@
+{
+  "approved_final_refits": 0,
+  "classifier_fit_seconds_total": 133.16087950000383,
+  "classifier_fits_total": 1476,
+  "confirmation_fits": 6,
+  "inner_fits": 1440,
+  "kmeans_analysis_seconds": 9.6172018999996,
+  "note": "Measured fitting time; excludes interpretation, I/O, notebook rendering and verification; no repeated searches in notebooks.",
+  "outer_refits": 30
+}

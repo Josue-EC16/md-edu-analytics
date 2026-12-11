@@ -1,0 +1,91 @@
+{
+  "complexity": [
+    6.666666666666667,
+    36.333333333333336,
+    18.666666666666668
+  ],
+  "config_key": "bcc3d1785c68857d50a2",
+  "converged": true,
+  "family": "arbol",
+  "fit_seconds_new": 0.26838089999910153,
+  "folds": [
+    {
+      "complexity": [
+        6,
+        31,
+        16
+      ],
+      "converged": true,
+      "fit_seconds": 0.0889790000001085,
+      "fold": 0,
+      "iterations": null,
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "57137505184f0a99f5869699d601eafb7a23b2f1af6fbe65e231011d83077ccd",
+      "train_rows": 18666,
+      "validation_row_id_sha256": "6873e0c10db8e36b39e18f66c4bdccd3cf8d6980c36f78f8c2e27ad63eca624d",
+      "validation_rows": 9334,
+      "warnings": []
+    },
+    {
+      "complexity": [
+        7,
+        37,
+        19
+      ],
+      "converged": true,
+      "fit_seconds": 0.09241060000022117,
+      "fold": 1,
+      "iterations": null,
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "384dd075b995b8073edca5c4e206bdf568052683aada81a5e8c0079ff5f3a032",
+      "train_rows": 18667,
+      "validation_row_id_sha256": "893009d793ee2de0bbb82b3a4254f79a2e0751c8ec1cd9462fa5f0649c3610e2",
+      "validation_rows": 9333,
+      "warnings": []
+    },
+    {
+      "complexity": [
+        7,
+        41,
+        21
+      ],
+      "converged": true,
+      "fit_seconds": 0.08699129999877186,
+      "fold": 2,
+      "iterations": null,
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "28b37e7929219bffbf36c6e9e496decb727607c968274d7cb4baa3d3b65f2e6d",
+      "train_rows": 18667,
+      "validation_row_id_sha256": "9005e61201beb3fb91f95101b79784e8412752ec994925fdf483b8e1f0b96843",
+      "validation_rows": 9333,
+      "warnings": []
+    }
+  ],
+  "new_fits": 3,
+  "params": {
+    "ccp_alpha": 0.0005,
+    "class_weight": {
+      "High": 1.5,
+      "Low": 1.0,
+      "Medium": 1.0
+    },
+    "criterion": "gini",
+    "max_depth": 12,
+    "max_features": null,
+    "min_samples_leaf": 75,
+    "min_samples_split": 2
+  },
+  "positions_sha256": "ba337272167724da21bf064588e3b1b62bb12d215d53b404f614614e6a25c21d",
+  "probability_classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "reused": false,
+  "reused_fits": 0,
+  "scenario": "sensibilidad",
+  "stage": "exterior_0"
+}

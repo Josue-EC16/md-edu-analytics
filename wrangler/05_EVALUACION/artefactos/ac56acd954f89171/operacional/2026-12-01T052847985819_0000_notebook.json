@@ -1,0 +1,12 @@
+{
+  "args": [
+    "notebook",
+    "--desde",
+    "raiz"
+  ],
+  "finished_utc": "2026-12-01T05:28:55.093269+00:00",
+  "stage": "notebook",
+  "started_utc": "2026-12-01T05:28:47.985819+00:00",
+  "success": true,
+  "wall_seconds": 7.1076260000008915
+}

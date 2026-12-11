@@ -1,0 +1,10 @@
+{
+  "files": {
+    "arbol_estructura_y_rutas.json": "84e7ed0b6bc2c2869c25092039c2f6a604b4c2347378aa7383a8781d877f1212",
+    "coeficientes_logistica.csv": "3f13c7a36d6ae1e632d6b824b20333a45fec55d9d3cb5d3c9aa9e5b9a25d474c",
+    "correlaciones_predictoras.csv": "4b72bae4953cf45d22743a2691bbafb7cb33e830c5584c097a003d9e217eb5e7",
+    "distribucion_hojas.csv": "d0e88ce6abf58eff14a08e7331a945f90aed115397137396da29f4f92a0ecc82",
+    "importancia_variables.csv": "b00eba5966f1257eda5bb117a8a9662ff8cb6fbc04631d6700c1b28dddafd3ce",
+    "reglas_arbol.txt": "e682bc20050fe36d2ea581628d57735614cd613474db5685ababc92c0aacf659"
+  }
+}

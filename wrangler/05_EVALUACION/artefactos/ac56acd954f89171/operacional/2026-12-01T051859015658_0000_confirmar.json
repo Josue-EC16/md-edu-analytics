@@ -1,0 +1,10 @@
+{
+  "args": [
+    "confirmar"
+  ],
+  "finished_utc": "2026-12-01T05:19:04.383023+00:00",
+  "stage": "confirmar",
+  "started_utc": "2026-12-01T05:18:59.015658+00:00",
+  "success": true,
+  "wall_seconds": 5.3683144000006
+}

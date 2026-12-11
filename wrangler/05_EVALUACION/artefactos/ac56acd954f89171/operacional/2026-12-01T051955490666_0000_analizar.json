@@ -1,0 +1,10 @@
+{
+  "args": [
+    "analizar"
+  ],
+  "finished_utc": "2026-12-01T05:20:13.258163+00:00",
+  "stage": "analizar",
+  "started_utc": "2026-12-01T05:19:55.490666+00:00",
+  "success": false,
+  "wall_seconds": 17.768349699999817
+}

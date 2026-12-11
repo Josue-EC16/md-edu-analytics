@@ -1,0 +1,13 @@
+{
+  "files": {
+    "arbol.joblib": "38c0b5cab66ce93f1efd61c348e641c04f5d71d208d8792ab97dda28dd188820",
+    "arbol_predicciones.csv": "c6774f92ebd6aaf25f463cea0dceae097cabfa7c2a4b27fdeabd8dbe1d206927",
+    "arbol_resultado.json": "a04eb13e8158fd90c2128b57eff3a6812e28c3abe97335bfe8107aab0eb6067b",
+    "logistica.joblib": "7cb3a2f118d9ed484ab7f7c19b607277716d7201a7821e15a936ced32a0a283b",
+    "logistica_predicciones.csv": "91313e45bdbaf568d2e607f17d07e9c131a44cb57e9ac58502bc56e46e28a1e2",
+    "logistica_resultado.json": "4cc2b9c2d6930eb9975699f474656d86291ca11e48d800507d0a18f96f9d48b2",
+    "referencia.joblib": "1e1769a313ec21c6d7aeb009efc55885e4607d1adb50ad47653876e27c226315",
+    "referencia_predicciones.csv": "4cd67bfac1caf0d0cca7a0231a46879d5bd30b7acc162c27622dedbad85d7ff9",
+    "referencia_resultado.json": "3f74e821b9176e64cc9c7d1187137a6df3131ee9a56ba131068ff619d133c394"
+  }
+}

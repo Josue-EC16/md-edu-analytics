@@ -1,0 +1,4 @@
+Modelo;Función;Macro F1 confirmación;Recall High;Precision High;Mejora interna;Dictamen
+arbol;principal;0.5333853473051543;0.52802989855846238;0.62240402769037129;False;No aprobado
+logistica;secundario;0.53432586579249686;0.53336892685531234;0.61476923076923073;False;No aprobado
+kmeans;apoyo descriptivo;;;;No aplica;Aprobado con restricciones

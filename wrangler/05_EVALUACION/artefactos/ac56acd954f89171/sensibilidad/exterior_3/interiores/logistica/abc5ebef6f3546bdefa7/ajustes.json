@@ -1,0 +1,84 @@
+{
+  "complexity": [
+    0.75
+  ],
+  "config_key": "abc5ebef6f3546bdefa7",
+  "converged": true,
+  "family": "logistica",
+  "fit_seconds_new": 0.18471510000017588,
+  "folds": [
+    {
+      "complexity": [
+        0.75
+      ],
+      "converged": true,
+      "fit_seconds": 0.060727400001269416,
+      "fold": 0,
+      "iterations": [
+        15
+      ],
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "42390bcfc7500625a8c4831f1e1fd0361d8d20a5f96a68d3b01468e88828e915",
+      "train_rows": 18666,
+      "validation_row_id_sha256": "d1e13f3ee777c696c484873d10ab3c2d45d838124996479febbac783fb8a4549",
+      "validation_rows": 9334,
+      "warnings": []
+    },
+    {
+      "complexity": [
+        0.75
+      ],
+      "converged": true,
+      "fit_seconds": 0.06294859999979963,
+      "fold": 1,
+      "iterations": [
+        15
+      ],
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "0f43a48ca1493d4a6c740f6a862ddc26c77453ed29c66684f87aab0b059256cf",
+      "train_rows": 18667,
+      "validation_row_id_sha256": "a2cae9e16fc6e59d9f2435cddf145b5d85dc98bbce7115ee58b88709f0162783",
+      "validation_rows": 9333,
+      "warnings": []
+    },
+    {
+      "complexity": [
+        0.75
+      ],
+      "converged": true,
+      "fit_seconds": 0.06103909999910684,
+      "fold": 2,
+      "iterations": [
+        15
+      ],
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "3836675b3fc305eda89afab584e3fe761b6ebf149c1922edb3ff143382fbfc8e",
+      "train_rows": 18667,
+      "validation_row_id_sha256": "a0ca995fb5b7b36d038f9eacb3ac8baaabfd152c603708cdf5e4e3c239b8415a",
+      "validation_rows": 9333,
+      "warnings": []
+    }
+  ],
+  "new_fits": 3,
+  "params": {
+    "C": 0.75,
+    "class_weight": {
+      "High": 1.5,
+      "Low": 1.0,
+      "Medium": 1.0
+    }
+  },
+  "positions_sha256": "95b9ee8386bca6337a5ee8e0f16274954e80919bd2fa893399363b88a7f25b42",
+  "probability_classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "reused": false,
+  "reused_fits": 0,
+  "scenario": "sensibilidad",
+  "stage": "exterior_3"
+}

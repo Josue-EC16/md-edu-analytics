@@ -1,0 +1,5 @@
+{
+  "frozen_sha256": "2d8f1437c942de06e29ebd26b032234ac9d359769bf02fbe5668e9f4112531bd",
+  "resume": "only missing models with identical frozen configuration",
+  "started_utc": "2026-12-01T05:19:00.570763+00:00"
+}

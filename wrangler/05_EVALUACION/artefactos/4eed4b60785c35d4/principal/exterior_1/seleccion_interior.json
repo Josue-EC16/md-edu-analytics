@@ -1,0 +1,71 @@
+{
+  "families": {
+    "arbol": {
+      "config_index": 0,
+      "feasible_inner": false,
+      "params": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2
+      },
+      "scores": {
+        "accuracy": 0.5153928571428571,
+        "config_index": 0,
+        "family": "arbol",
+        "feasible": false,
+        "fit_seconds": 0.21613449999949808,
+        "fn_high": 3674,
+        "fp_high": 1952,
+        "macro_f1": 0.51853440523157,
+        "params": "{\"ccp_alpha\":0.0,\"class_weight\":null,\"criterion\":\"gini\",\"max_depth\":5,\"min_samples_leaf\":10,\"min_samples_split\":2}",
+        "precision_high": 0.6296717890343388,
+        "recall_high": 0.4746174746174746,
+        "scenario": "principal",
+        "stage": "exterior_1",
+        "threshold": "argmax"
+      },
+      "threshold": null
+    },
+    "logistica": {
+      "config_index": 11,
+      "feasible_inner": true,
+      "params": {
+        "C": 10,
+        "class_weight": {
+          "High": 4,
+          "Low": 1,
+          "Medium": 1
+        }
+      },
+      "scores": {
+        "accuracy": 0.5331785714285714,
+        "config_index": 11,
+        "family": "logistica",
+        "feasible": true,
+        "fit_seconds": 0.24084420000053797,
+        "fn_high": 3201,
+        "fp_high": 2433,
+        "macro_f1": 0.5386429363069662,
+        "params": "{\"C\":10,\"class_weight\":{\"High\":4,\"Low\":1,\"Medium\":1}}",
+        "precision_high": 0.6091566265060241,
+        "recall_high": 0.5422565422565423,
+        "scenario": "principal",
+        "stage": "exterior_1",
+        "threshold": "0.7"
+      },
+      "threshold": 0.7
+    }
+  },
+  "reference_inner": {
+    "accuracy": 0.5374285714285715,
+    "fn_high": 3738,
+    "fp_high": 1596,
+    "macro_f1": 0.5381422929728339,
+    "precision_high": 0.670995670995671,
+    "recall_high": 0.46546546546546547
+  },
+  "scores_sha256": "2fbd334cf6c47b7d12cbc2780443fd40eaacb67481eaebf5c4dbd54528c3f756"
+}
