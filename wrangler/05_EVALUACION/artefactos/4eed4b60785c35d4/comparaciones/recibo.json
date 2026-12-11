@@ -1,0 +1,23 @@
+{
+  "files": {
+    "analisis_falsos_negativos.csv": "9733b0d84f9818260c7f9e8035b6a207def0d22f6bc8d82a90b334c9a9d3e956",
+    "analisis_falsos_positivos.csv": "7945f8f41acc079dafd8b21d4e32b084177c80861bbb980c2b66be1cead4555a",
+    "calibracion.csv": "780397c750cfe1a49ce1049821b55ed5e2fadbed1239912bfa1e13cb97822799",
+    "calibracion_resumen.csv": "45adac2785fe252e3c7e767839d74bddbf5fa58293545d6b92679ecafa02d0fc",
+    "coincidencias_modelos.csv": "6d7d32f0369f1ff90c81bf38198bf93f4d5cbbba18e5a1bfe7aa18828fb16ca5",
+    "coincidencias_resumen.csv": "ed7b8a9ee58e66576736e6b53360c4b8abeb2563a9cd5361fa7182b99ce91631",
+    "comparacion_modelos.csv": "f8a3fc7f8faf9d4bfd7cb47107dfd36e02867ef7f70d0e97c66ece1684c4c8d9",
+    "diferencias_pareadas.csv": "e8f592fdc069a110accf00892a5de282169292b9a0b1ba0ada04ac842bd79012",
+    "evaluacion_class_weight.csv": "bd9103a3b2a936d39d92703ae18b2fe69fe06a697daa2a4d155560f8574e7812",
+    "evaluacion_umbrales.csv": "6a8a8fcdc3ff9aec23df0ca6069e3dcb7580eb94d50c2ccee33c7d29351fb42d",
+    "hiperparametros_evaluados.csv": "a9eebf3d7e2414b9b58fa4036b745bba214013fe57fc44c8e01c3ff172968072",
+    "matriz_decision.csv": "b6a6ce03fe6fe324757cc04f9e86668b8dc61c6c37f09874e72ba64aa1a2bfe7",
+    "metricas_globales.csv": "ef65c142055987f90af7dd5960b0bfd18f16bdd161dbde23b82571d7a149f651",
+    "metricas_por_clase.csv": "2b50f5adb26fa8440b5fcc470dd1675199649415acfaefefd651674469fd3889",
+    "perfiles_errores_categoricos.csv": "3de66259477fbed82433ebfcf754bccc66d3b4340a7c872f9b90100ddd738f37",
+    "perfiles_errores_numericos.csv": "9b7b36de82ac767d623e581136582448e5caacb0be364d2c399c0431ac8af81a",
+    "registros_errores.csv": "82cbdecb92094d477c93053e1e3fb1357e8bc2704d469bfebd9cf9ecd64b2915",
+    "resultados_validacion_cruzada.csv": "c01e0c9240827d4a9740cf61be7f2a0de7e0ebe9561bfb0ae19304f9dea40fd4",
+    "resumen_class_weight.csv": "d65d0826fe98e56d9e3165af3b0487e9ce568c4003b28270718818e1a99aede5"
+  }
+}

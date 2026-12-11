@@ -1,0 +1,95 @@
+{
+  "experiment_id": "4eed4b60785c35d4",
+  "frozen_sha256": "93039c914a3c612e21a9dfe5a701388cb9faa1011916444ec925bef612522916",
+  "historical_test_reused": false,
+  "message": "Sin mejora aceptable bajo los criterios establecidos.",
+  "models": {
+    "arbol": {
+      "declared_targets": {
+        "macro_f1_078": false,
+        "recall_high_085": false
+      },
+      "evaluated_model": "confirmacion/principal_arbol.joblib",
+      "evaluated_model_sha256": "fd1811354dedc641f995274369a9affcefa08b016285eb7a6f71579784774bb8",
+      "external_confirmation": "pending",
+      "institutional_use": false,
+      "internal_criteria_met": false,
+      "refitted_export": null,
+      "role": "principal",
+      "settings": {
+        "config_index": 0,
+        "feasible_inner": false,
+        "params": {
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 5,
+          "min_samples_leaf": 10,
+          "min_samples_split": 2
+        },
+        "scores": {
+          "accuracy": 0.5194,
+          "config_index": 0,
+          "family": "arbol",
+          "feasible": false,
+          "fit_seconds": 0.2795739999992293,
+          "fn_high": 4314,
+          "fp_high": 2688,
+          "macro_f1": 0.5251611406640452,
+          "params": "{\"ccp_alpha\":0.0,\"class_weight\":null,\"criterion\":\"gini\",\"max_depth\":5,\"min_samples_leaf\":10,\"min_samples_split\":2}",
+          "precision_high": 0.6222066057624737,
+          "recall_high": 0.5064637913282233,
+          "scenario": "principal",
+          "stage": "seleccion_final",
+          "threshold": "argmax"
+        },
+        "threshold": null
+      },
+      "verdict": "No aprobado"
+    },
+    "logistica": {
+      "declared_targets": {
+        "macro_f1_078": false,
+        "recall_high_085": false
+      },
+      "evaluated_model": "confirmacion/principal_logistica.joblib",
+      "evaluated_model_sha256": "b6f49f11bd854527acd5315e1c8177b976bb049c3ec1dfc881f32d96a4ef7b97",
+      "external_confirmation": "pending",
+      "institutional_use": false,
+      "internal_criteria_met": false,
+      "refitted_export": null,
+      "role": "secundario",
+      "settings": {
+        "config_index": 6,
+        "feasible_inner": true,
+        "params": {
+          "C": 1,
+          "class_weight": {
+            "High": 2,
+            "Low": 1,
+            "Medium": 1
+          }
+        },
+        "scores": {
+          "accuracy": 0.5344285714285715,
+          "config_index": 6,
+          "family": "logistica",
+          "feasible": true,
+          "fit_seconds": 0.2723814000000857,
+          "fn_high": 4091,
+          "fp_high": 2786,
+          "macro_f1": 0.5392796306361329,
+          "params": "{\"C\":1,\"class_weight\":{\"High\":2,\"Low\":1,\"Medium\":1}}",
+          "precision_high": 0.6253362022592792,
+          "recall_high": 0.5319757464820959,
+          "scenario": "principal",
+          "stage": "seleccion_final",
+          "threshold": "0.55"
+        },
+        "threshold": 0.55
+      },
+      "verdict": "No aprobado"
+    }
+  },
+  "validation_receipt_sha256": "f72f12fb245a83ec88368bb395d6db8535d5f29282b0931aaa6bf300789151b9"
+}

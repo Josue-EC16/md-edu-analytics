@@ -1,0 +1,19 @@
+{
+  "arbol": "No aprobado",
+  "classifier_fits": 1476,
+  "decision": "Sin mejora aceptable bajo los criterios establecidos.",
+  "experiment_id": "4eed4b60785c35d4",
+  "external_confirmation": "Confirmación externa independiente pendiente.",
+  "historical_manifests_preserved": true,
+  "independent_model_reload": "EXACT",
+  "inner_checkpoints": 480,
+  "kmeans": "Aprobado con restricciones descriptivas",
+  "kpi_high_percent": 24.974,
+  "logistica": "No aprobado",
+  "new_random_forest_fits": 0,
+  "notebooks": 5,
+  "notebooks_root_phase_folder_clean_copy": "PASS",
+  "phase": "5 Evaluación",
+  "phase6": "Especificada; dashboard no implementado; clasificadores no habilitados para despliegue predictivo",
+  "status": "COMPLETA: ejecutada y verificada"
+}

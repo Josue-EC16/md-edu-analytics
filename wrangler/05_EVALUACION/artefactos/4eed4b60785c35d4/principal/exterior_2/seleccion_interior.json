@@ -1,0 +1,67 @@
+{
+  "families": {
+    "arbol": {
+      "config_index": 2,
+      "feasible_inner": false,
+      "params": {
+        "ccp_alpha": 0.001,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 12,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2
+      },
+      "scores": {
+        "accuracy": 0.516,
+        "config_index": 2,
+        "family": "arbol",
+        "feasible": false,
+        "fit_seconds": 0.3245601999997234,
+        "fn_high": 3480,
+        "fp_high": 2074,
+        "macro_f1": 0.5216752119328775,
+        "params": "{\"ccp_alpha\":0.001,\"class_weight\":null,\"criterion\":\"gini\",\"max_depth\":12,\"min_samples_leaf\":100,\"min_samples_split\":2}",
+        "precision_high": 0.6287810989797745,
+        "recall_high": 0.5023595023595023,
+        "scenario": "principal",
+        "stage": "exterior_2",
+        "threshold": "argmax"
+      },
+      "threshold": null
+    },
+    "logistica": {
+      "config_index": 8,
+      "feasible_inner": true,
+      "params": {
+        "C": 10,
+        "class_weight": null
+      },
+      "scores": {
+        "accuracy": 0.5330357142857143,
+        "config_index": 8,
+        "family": "logistica",
+        "feasible": true,
+        "fit_seconds": 0.24003690000063216,
+        "fn_high": 3021,
+        "fp_high": 2633,
+        "macro_f1": 0.5391812160661462,
+        "params": "{\"C\":10,\"class_weight\":null}",
+        "precision_high": 0.6013626040878123,
+        "recall_high": 0.567996567996568,
+        "scenario": "principal",
+        "stage": "exterior_2",
+        "threshold": "0.35"
+      },
+      "threshold": 0.35
+    }
+  },
+  "reference_inner": {
+    "accuracy": 0.5373571428571429,
+    "fn_high": 3669,
+    "fp_high": 1603,
+    "macro_f1": 0.5387705869693592,
+    "precision_high": 0.674649888370205,
+    "recall_high": 0.47533247533247536
+  },
+  "scores_sha256": "7b7c80d68e33ce7574cc9c62be719de2d1245e86aee32670dde0eab9094215ed"
+}

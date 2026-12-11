@@ -1,0 +1,21 @@
+{
+  "complete_protocol_authorized_even_if_exceeds_guide": true,
+  "exceeds_two_hours": false,
+  "stages": [
+    {
+      "finished_utc": "2026-12-01T05:13:06.173618+00:00",
+      "measurement": "OS process start to last output write; includes selection/scoring/I-O, excludes subsequent process teardown",
+      "stage": "busqueda",
+      "started_utc": "2026-12-01T04:59:48.9632240Z",
+      "wall_seconds": 797.2103941440582
+    },
+    {
+      "finished_utc": "2026-12-01T05:16:28.899151+00:00",
+      "measurement": "OS process start to last output write; includes selection/scoring/I-O, excludes subsequent process teardown",
+      "stage": "congelacion",
+      "started_utc": "2026-12-01T05:13:16.1205727Z",
+      "wall_seconds": 192.7785782814026
+    }
+  ],
+  "wall_seconds": 989.9889724254608
+}

@@ -1,0 +1,87 @@
+{
+  "complexity": [
+    5.0,
+    63.0,
+    32.0
+  ],
+  "config_key": "490209a98eb188fc563d",
+  "converged": true,
+  "family": "arbol",
+  "fit_seconds_new": 0.24067980000108946,
+  "folds": [
+    {
+      "complexity": [
+        5,
+        63,
+        32
+      ],
+      "converged": true,
+      "fit_seconds": 0.0765467000001081,
+      "fold": 0,
+      "iterations": null,
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "76365145486ac19a4b59b70c71482627738a3ebb4141248d1709203aaa1c4114",
+      "train_rows": 18666,
+      "validation_row_id_sha256": "ba6dfacd4305a4f5c0c819ab6c8dd2cedcf4803206b36539edae9539ce31c717",
+      "validation_rows": 9334,
+      "warnings": []
+    },
+    {
+      "complexity": [
+        5,
+        63,
+        32
+      ],
+      "converged": true,
+      "fit_seconds": 0.08475480000015523,
+      "fold": 1,
+      "iterations": null,
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "c53610eb40aed24619532c4d8372f21a9d3523c0485cef7f693da39d9bb40950",
+      "train_rows": 18667,
+      "validation_row_id_sha256": "825a391c54e0f536dfc0a72969c4dac0f9664a76d7578398b09b958743e7ce92",
+      "validation_rows": 9333,
+      "warnings": []
+    },
+    {
+      "complexity": [
+        5,
+        63,
+        32
+      ],
+      "converged": true,
+      "fit_seconds": 0.07937830000082613,
+      "fold": 2,
+      "iterations": null,
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "96c1f7ef1b74651c47c84f7a35aec81ed2f63758f15c5c17e21f71bfe7a46bf4",
+      "train_rows": 18667,
+      "validation_row_id_sha256": "92e22dd1190f8f5b6df4ca540e9f6e0c43e132b951ce21f650763512bc0e82ef",
+      "validation_rows": 9333,
+      "warnings": []
+    }
+  ],
+  "new_fits": 3,
+  "params": {
+    "ccp_alpha": 0.0001,
+    "class_weight": null,
+    "criterion": "entropy",
+    "max_depth": 5,
+    "max_features": null,
+    "min_samples_leaf": 25,
+    "min_samples_split": 10
+  },
+  "positions_sha256": "d5c8fec3550bcbb9831ba329d13a2317c6666312fc09063bfe96853c41e56392",
+  "probability_classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "reused": false,
+  "reused_fits": 0,
+  "scenario": "principal",
+  "stage": "exterior_2"
+}

@@ -1,0 +1,47 @@
+{
+  "family": "arbol",
+  "fits": 3,
+  "folds": [
+    {
+      "fit_seconds": 0.08595140000034007,
+      "fold": 0,
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "57137505184f0a99f5869699d601eafb7a23b2f1af6fbe65e231011d83077ccd",
+      "train_rows": 18666,
+      "validation_row_id_sha256": "6873e0c10db8e36b39e18f66c4bdccd3cf8d6980c36f78f8c2e27ad63eca624d",
+      "validation_rows": 9334
+    },
+    {
+      "fit_seconds": 0.09393289999934495,
+      "fold": 1,
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "384dd075b995b8073edca5c4e206bdf568052683aada81a5e8c0079ff5f3a032",
+      "train_rows": 18667,
+      "validation_row_id_sha256": "893009d793ee2de0bbb82b3a4254f79a2e0751c8ec1cd9462fa5f0649c3610e2",
+      "validation_rows": 9333
+    },
+    {
+      "fit_seconds": 0.09770000000025902,
+      "fold": 2,
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "28b37e7929219bffbf36c6e9e496decb727607c968274d7cb4baa3d3b65f2e6d",
+      "train_rows": 18667,
+      "validation_row_id_sha256": "9005e61201beb3fb91f95101b79784e8412752ec994925fdf483b8e1f0b96843",
+      "validation_rows": 9333
+    }
+  ],
+  "params": {
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced",
+    "criterion": "gini",
+    "max_depth": 15,
+    "min_samples_leaf": 100,
+    "min_samples_split": 20
+  },
+  "scenario": "sensibilidad",
+  "stage": "exterior_0",
+  "total_fit_seconds": 0.27758429999994405
+}

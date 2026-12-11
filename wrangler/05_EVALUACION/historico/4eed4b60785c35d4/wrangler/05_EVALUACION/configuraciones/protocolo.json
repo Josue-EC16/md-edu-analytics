@@ -1,0 +1,491 @@
+{
+  "acceptance": {
+    "approval_requires": "outer aggregate and fixed validation and full-training feasible selection",
+    "comparator": "historical logistic C100/no weights, refitted on same rows",
+    "macro_f1_loss_max": 0.0,
+    "precision_high_min": 0.6,
+    "recall_high_strict_improvement": true,
+    "tolerance": 1e-12
+  },
+  "architecture": {
+    "principal": "arbol",
+    "random_forest": "historical only",
+    "secondary": "logistica",
+    "support": "kmeans"
+  },
+  "budget_hours_approx": 2,
+  "calibration": "diagnostic only; raw label probability estimates, not clinical risk",
+  "candidates": {
+    "arbol": [
+      {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2
+      },
+      {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 12,
+        "min_samples_leaf": 50,
+        "min_samples_split": 2
+      },
+      {
+        "ccp_alpha": 0.001,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 12,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2
+      },
+      {
+        "ccp_alpha": 0.001,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 3,
+        "min_samples_leaf": 10,
+        "min_samples_split": 20
+      },
+      {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 15,
+        "min_samples_leaf": 50,
+        "min_samples_split": 20
+      },
+      {
+        "ccp_alpha": 0.001,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 8,
+        "min_samples_leaf": 50,
+        "min_samples_split": 20
+      },
+      {
+        "ccp_alpha": 0.001,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 15,
+        "min_samples_leaf": 10,
+        "min_samples_split": 20
+      },
+      {
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 3,
+        "min_samples_leaf": 50,
+        "min_samples_split": 10
+      },
+      {
+        "ccp_alpha": 0.001,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2
+      },
+      {
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 15,
+        "min_samples_leaf": 100,
+        "min_samples_split": 20
+      },
+      {
+        "ccp_alpha": 0.0001,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 3,
+        "min_samples_leaf": 100,
+        "min_samples_split": 10
+      },
+      {
+        "ccp_alpha": 0.001,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 8,
+        "min_samples_leaf": 10,
+        "min_samples_split": 10
+      },
+      {
+        "ccp_alpha": 0.001,
+        "class_weight": {
+          "High": 2,
+          "Low": 1,
+          "Medium": 1
+        },
+        "criterion": "gini",
+        "max_depth": 12,
+        "min_samples_leaf": 25,
+        "min_samples_split": 10
+      },
+      {
+        "ccp_alpha": 0.0001,
+        "class_weight": {
+          "High": 2,
+          "Low": 1,
+          "Medium": 1
+        },
+        "criterion": "entropy",
+        "max_depth": 12,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2
+      },
+      {
+        "ccp_alpha": 0.0,
+        "class_weight": {
+          "High": 2,
+          "Low": 1,
+          "Medium": 1
+        },
+        "criterion": "gini",
+        "max_depth": 8,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2
+      },
+      {
+        "ccp_alpha": 0.001,
+        "class_weight": {
+          "High": 2,
+          "Low": 1,
+          "Medium": 1
+        },
+        "criterion": "gini",
+        "max_depth": 12,
+        "min_samples_leaf": 50,
+        "min_samples_split": 10
+      },
+      {
+        "ccp_alpha": 0.0,
+        "class_weight": {
+          "High": 2,
+          "Low": 1,
+          "Medium": 1
+        },
+        "criterion": "entropy",
+        "max_depth": 12,
+        "min_samples_leaf": 10,
+        "min_samples_split": 10
+      },
+      {
+        "ccp_alpha": 0.0001,
+        "class_weight": {
+          "High": 2,
+          "Low": 1,
+          "Medium": 1
+        },
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 10,
+        "min_samples_split": 20
+      },
+      {
+        "ccp_alpha": 0.0,
+        "class_weight": {
+          "High": 4,
+          "Low": 1,
+          "Medium": 1
+        },
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 50,
+        "min_samples_split": 20
+      },
+      {
+        "ccp_alpha": 0.001,
+        "class_weight": {
+          "High": 4,
+          "Low": 1,
+          "Medium": 1
+        },
+        "criterion": "entropy",
+        "max_depth": 15,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2
+      },
+      {
+        "ccp_alpha": 0.0,
+        "class_weight": {
+          "High": 4,
+          "Low": 1,
+          "Medium": 1
+        },
+        "criterion": "entropy",
+        "max_depth": 5,
+        "min_samples_leaf": 25,
+        "min_samples_split": 10
+      },
+      {
+        "ccp_alpha": 0.0001,
+        "class_weight": {
+          "High": 4,
+          "Low": 1,
+          "Medium": 1
+        },
+        "criterion": "entropy",
+        "max_depth": 3,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2
+      },
+      {
+        "ccp_alpha": 0.0001,
+        "class_weight": {
+          "High": 4,
+          "Low": 1,
+          "Medium": 1
+        },
+        "criterion": "entropy",
+        "max_depth": 15,
+        "min_samples_leaf": 100,
+        "min_samples_split": 20
+      },
+      {
+        "ccp_alpha": 0.0001,
+        "class_weight": {
+          "High": 4,
+          "Low": 1,
+          "Medium": 1
+        },
+        "criterion": "entropy",
+        "max_depth": 3,
+        "min_samples_leaf": 100,
+        "min_samples_split": 10
+      }
+    ],
+    "logistica": [
+      {
+        "C": 0.1,
+        "class_weight": null
+      },
+      {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      {
+        "C": 0.1,
+        "class_weight": {
+          "High": 2,
+          "Low": 1,
+          "Medium": 1
+        }
+      },
+      {
+        "C": 0.1,
+        "class_weight": {
+          "High": 4,
+          "Low": 1,
+          "Medium": 1
+        }
+      },
+      {
+        "C": 1,
+        "class_weight": null
+      },
+      {
+        "C": 1,
+        "class_weight": "balanced"
+      },
+      {
+        "C": 1,
+        "class_weight": {
+          "High": 2,
+          "Low": 1,
+          "Medium": 1
+        }
+      },
+      {
+        "C": 1,
+        "class_weight": {
+          "High": 4,
+          "Low": 1,
+          "Medium": 1
+        }
+      },
+      {
+        "C": 10,
+        "class_weight": null
+      },
+      {
+        "C": 10,
+        "class_weight": "balanced"
+      },
+      {
+        "C": 10,
+        "class_weight": {
+          "High": 2,
+          "Low": 1,
+          "Medium": 1
+        }
+      },
+      {
+        "C": 10,
+        "class_weight": {
+          "High": 4,
+          "Low": 1,
+          "Medium": 1
+        }
+      },
+      {
+        "C": 100,
+        "class_weight": null
+      },
+      {
+        "C": 100,
+        "class_weight": "balanced"
+      },
+      {
+        "C": 100,
+        "class_weight": {
+          "High": 2,
+          "Low": 1,
+          "Medium": 1
+        }
+      },
+      {
+        "C": 100,
+        "class_weight": {
+          "High": 4,
+          "Low": 1,
+          "Medium": 1
+        }
+      }
+    ]
+  },
+  "code_sha256": {
+    "scripts/base.py": "28a26f68501eaabae3637e9757b4804abe400f85e936f7528e6be46a9f59b0d4",
+    "scripts/metricas.py": "1442bbe8dc570b707c4c93f4e4809957ff66a8b8e976949b83fce570369e048f",
+    "scripts/optimizacion.py": "e6d2004604670dbfb2fb9670c7b66836a8cf2d139bd10cda5891b28ed2b2cf55",
+    "scripts/umbrales.py": "f96f5aff5e0014e042e9f05b501ba97e6c699e4673870f01fdbfd1053758c074"
+  },
+  "declared_targets": {
+    "macro_f1": 0.78,
+    "provenance": "User declared now; not retroactively attributed to Phase 1",
+    "recall_high": 0.85,
+    "silhouette_gt": 0.6
+  },
+  "inner_folds": 3,
+  "inputs": {
+    "classes": {
+      "High": 12487,
+      "Low": 16369,
+      "Medium": 21144
+    },
+    "dataset": [
+      50000,
+      16
+    ],
+    "kpi_high_percent": 24.974,
+    "membership_order_reconstruction": "EXACT",
+    "partition_rows": [
+      {
+        "High": 8741,
+        "Low": 11458,
+        "Medium": 14801,
+        "partition": "train",
+        "rows": 35000
+      },
+      {
+        "High": 1873,
+        "Low": 2455,
+        "Medium": 3172,
+        "partition": "validation",
+        "rows": 7500
+      },
+      {
+        "High": 1873,
+        "Low": 2456,
+        "Medium": 3171,
+        "partition": "test",
+        "rows": 7500
+      }
+    ],
+    "phase3_artifact_hashes": 8,
+    "phase3_manifest_sha256": "50cd682633fde10258bbb8312d2f88f084077f6f537c17e47b2fe009fd2d3981",
+    "phase4_archived_artifact_hashes": 114,
+    "phase4_manifest_sha256": "4e20cfcacc9a3e23886e10564a53d6445541665620aba8a0ac9267b183004442",
+    "source_sha256": "585c433cf9b447df6812c76dbb6732d2bb663689a7b595a9a4b5d777fea991d5"
+  },
+  "no_feasible_inner": "use best argmax macro F1 as diagnostic fallback; flag explicitly",
+  "outer_folds_sha256": "828e8dc686882e8d6e2c09ed1348aa78382c046fb0a578023ca6373392b77347",
+  "parallelism": {
+    "fits": 1,
+    "numerical_threads": 1
+  },
+  "predictors": {
+    "principal": [
+      "Major_Category",
+      "Year_of_Study",
+      "Pre_Semester_GPA",
+      "Weekly_GenAI_Hours",
+      "Primary_Use_Case",
+      "Prompt_Engineering_Skill",
+      "Tool_Diversity",
+      "Paid_Subscription",
+      "Traditional_Study_Hours",
+      "Perceived_AI_Dependency",
+      "Institutional_Policy",
+      "Anxiety_Level_During_Exams",
+      "Post_Semester_GPA",
+      "Skill_Retention_Score"
+    ],
+    "sensibilidad": [
+      "Major_Category",
+      "Year_of_Study",
+      "Pre_Semester_GPA",
+      "Weekly_GenAI_Hours",
+      "Primary_Use_Case",
+      "Prompt_Engineering_Skill",
+      "Tool_Diversity",
+      "Paid_Subscription",
+      "Traditional_Study_Hours",
+      "Perceived_AI_Dependency",
+      "Institutional_Policy",
+      "Anxiety_Level_During_Exams"
+    ]
+  },
+  "schema_version": 1,
+  "seed": 42,
+  "selection": [
+    "recall_High desc",
+    "macro_f1 desc",
+    "precision_High desc",
+    "simplicity asc"
+  ],
+  "test_policy": "no new inference or optimization on historical test",
+  "thresholds": [
+    null,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8
+  ],
+  "versions": {
+    "Python": "3.10.6",
+    "ipykernel": "7.3.0",
+    "joblib": "1.6.0",
+    "matplotlib": "3.10.9",
+    "nbclient": "0.11.0",
+    "nbformat": "5.11.1",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.15.3",
+    "seaborn": "0.13.2",
+    "threadpoolctl": "3.7.0"
+  }
+}
