@@ -1,0 +1,603 @@
+{
+  "before_files": 10932,
+  "before_bytes": 1744597857,
+  "files_observed": 10954,
+  "bytes_observed": 1747155762,
+  "scope": "árbol del proyecto sin Git, entornos virtuales ni cachés",
+  "unchanged": 10905,
+  "unexpected_changes": [],
+  "unchanged_inventory_sha256": {
+    "initial": "80529fdf9e242797da5b67c2deaee95cc3b78b469bc1a2c83ba43681fd674995",
+    "final": "80529fdf9e242797da5b67c2deaee95cc3b78b469bc1a2c83ba43681fd674995"
+  },
+  "changed": {
+    "README.md": {
+      "before": "57216800c5d1fa87a8d034bd9bf5e380afbd2eb2c6a56fd8a718a7df36d2b941",
+      "after": "5b22f4603dba2165299923c82c49fd6e7c1c577f65a1b2c5f579316d6d29a17a"
+    },
+    "app/frontend/app.js": {
+      "before": "3dcbb2cc0338516b364835a311e963099ae0faaa9859fdbf48c77b0d7fc12d6b",
+      "after": "313ce34f3f5ba88ccb4c8a0eb4205be8ed98980b732dbfb9ce5e25a542bd6a43"
+    },
+    "app/frontend/style.css": {
+      "before": "8601556c15c4bba84a58afff933432f09cd2443cb1c8f7d5e8a93a1d875bbec2",
+      "after": "1adc528ef6a680a372f0d217ff15ef8fa6e663a873c74b5b2bbbcde11e403cde"
+    },
+    "app/main.py": {
+      "before": "94000d80394b43accf208bd9a98626a72fbc2712d8c7a395e5672dc285a3659d",
+      "after": "bed3f03a7960604baf45cdd6da120dc20c8f554a92f0af5cb1022d747404581a"
+    },
+    "app/repository.py": {
+      "before": "639ae9dc708a9997425f6a240f6bee3fc1e527869dedce52b81683c440ea524b",
+      "after": "c1574147b0da3a598ad772789b45a033594fea0c554cb752dc3d6cb2cd504a69"
+    },
+    "app/services.py": {
+      "before": "66346e5789f5731e71e6c487b230f29ee16ebde48fbf70db883024021691ab91",
+      "after": "d65f5f240e8f0efa6584cab4ef7edb389e31f1892182ac3174df0b14c877f292"
+    },
+    "deployment/Dockerfile": {
+      "before": "94befc44377d035cd43e9686637d0a5b26c73b9dc1baa3da8418228dc2c75702",
+      "after": "0cb1ea110ad199beaada00d97afebe5795ddac81e645b7be8211166eb517a658"
+    },
+    "deployment/Dockerfile.dockerignore": {
+      "before": "3999481f6d2112b090ea7eee2fbf71123f6b8fd51af2d7d37e123a8ba407f0cf",
+      "after": "f871af9d53250de60ffd7ca954793e5f86a3c7dcc63327b72bdaf1d094142771"
+    },
+    "deployment/README.md": {
+      "before": "8e18c7fbb5865ebea0bd40a298d12b6dd9dc83207c5825093c4c9731dc2b18c7",
+      "after": "56e35be8335ef63e869b2a2bb40e599a55022fd7bb1753077a37852c4c2032b7"
+    },
+    "deployment/build_static_demo.py": {
+      "before": "2b044ad211f0fa961dd8e08bb5c185f51727676c902977ee5f530ee1b6111055",
+      "after": "22c887fa47cd289c403a6a3faf47f16cce83ab0ba4b635b97518f47f3a6b93e7"
+    },
+    "docs/ENTORNO_PROYECTO.md": {
+      "before": "8ae807d31f45b7ba0d3e1331e823f2382007bf9c361481c0200395a95ceb719b",
+      "after": "56ea9ee676a44958588152646f46522c3cc3aa8aabe6dc447611705a7a8913aa"
+    },
+    "docs/INFORMACION_GENERAL_PROYECTO_EDUANALYTICS.md": {
+      "before": "1555e475a0b93614cdfff34a434178393fe687b671a4caf1b1a8c01bbe6829a0",
+      "after": "a373a18b365d9ea9619d531bf75886ef98ea388593fa634df7e78ab3efc81d23"
+    },
+    "docs/notebook_eduanalytics_md.ipynb": {
+      "before": "7aa6f2f21ca8e036d297a785bfad3fe2fb196fb183a15a44d31e848c4d5354b4",
+      "after": "2fd4c5fa718ae5c1cb2397b62406303fe34f41178949675d5e817548481e0e7b"
+    },
+    "edu_analitycs_clusterizacion_kmeans.ipynb": {
+      "before": "5d14d72610c229f4b8af79c3b5ac491c1b243c2b0f67f415fc6291729fd5c4f2",
+      "after": "62cdfaca8877fb94d6f5f2934c7e00932e4662862612aab54116cb7babcb1159"
+    },
+    "tools/presentacion_eduanalytics_h2.html": {
+      "before": "b510480954c51fa96578fe8d2df8bfefc719fb46531ec8d17d5d136781823fe3",
+      "after": "1a5e0b65cf38fdf7e716ef262e2510d53bce094525adcd0d34a9763cf42f047b"
+    },
+    "tools/probar_navegador_despliegue.py": {
+      "before": "cbf3228a80523342b5e844018c1ced6a8c205cddf5d2917b110f5d938789ca89",
+      "after": "a88f8118249a75591e5c1f83400a552c84de6d24c3fb38c3ba85a036472b2a1a"
+    },
+    "tools/reportes_analisis_dataset_principal.html": {
+      "before": "4399ba14645e4691c0345a0aebc8348edb369428a7d7af8eddc1274a6dfef9cc",
+      "after": "00d4e185b52d6990c32a2ed18ddc322580401479e90582cd20edd000f76ef7d5"
+    },
+    "tools/verificar_despliegue.py": {
+      "before": "2b44032765968fd491e7028b4643a0a5cdc9f30ccaf466a10a3f02ff634939fc",
+      "after": "4167d9b5f3aa3998c960fa7324e5218fe7a131c74a28d0c23f4c9df1811320b7"
+    },
+    "tools/verificar_html.js": {
+      "before": "e9b2b8ebe1a16355aa12d0e5cd7b622cbe2ed0dad8a7ba8034f46fc00b57cc0f",
+      "after": "f169cb955ea01dfb63d661506d0a2dcdc26142dc257f8933b9c651ebd6918987"
+    },
+    "wrangler/06_DESPLIEGUE/01_despliegue.ipynb": {
+      "before": "22d5789a3ad29afd145c13e96cb55dc27ab3a6435ddd14d4543f6aeb930bd993",
+      "after": "9de356fc13bd7a6fab5b50b5a4c15ab381ab62ea4f4e77636bc5ca7bccd7f2c2"
+    },
+    "wrangler/06_DESPLIEGUE/CONCLUSIONES.md": {
+      "before": "9d52c3c7308206f7c9ce0c3189d0866858ce249dab3c8feaaf6b815f8a9593d4",
+      "after": "9b5b6a90c5f3205b8bd7ea55c571265492b025a8c69757db552fc3d417ba6a5e"
+    },
+    "wrangler/06_DESPLIEGUE/INFORME_FASE_6.md": {
+      "before": "c931db91576bd9531eac0fba5f42dbc0fc9b8051a4bff3c9d4e6e6af9debc155",
+      "after": "3d6873aae0f9cc35ba004fca30a9b67ad0afeaeb086614bac9f0db158da96e53"
+    },
+    "wrangler/06_DESPLIEGUE/INFORME_FINAL_PROYECTO.md": {
+      "before": "6aa112eabdf9a3fbba5b24de24436ded8085895d75efa5e28de96b477d924858",
+      "after": "270e410772fc4e8cc70c57357e47002cf7c09478e9008fdac7647280388b0d66"
+    },
+    "wrangler/06_DESPLIEGUE/INFORME_PRUEBAS.md": {
+      "before": "0086f044d69717386d53baa4efd2fc28c64695bdb85adf9dc2df6baeefe5f8d1",
+      "after": "ce965911b3d81f0b9d3175cb6b7b70404c7feda6a671f95e20b86744eaeadce0"
+    },
+    "wrangler/06_DESPLIEGUE/MANUAL_TECNICO.md": {
+      "before": "a03062f1b206f0f69a0b58b66c6db81891c1405ee2a30d570a3967618cfd1814",
+      "after": "02001ad569697053b06568ce54b8a659e277c0e1301ae2fd21090dcfe21054cc"
+    },
+    "wrangler/06_DESPLIEGUE/MANUAL_USUARIO.md": {
+      "before": "a8a34ae7183c8fb44b80486e711e6e1f345febdec957df2647b92cc44a9cae77",
+      "after": "68f0cb67d03d5d2259864c4086efa5b1023cae7fac4ff3db02cae444a7eb5908"
+    },
+    "wrangler/06_DESPLIEGUE/PLAN_MANTENIMIENTO.md": {
+      "before": "ee5324ad4f58ff6f42b8ec4c593fdba4b3c8493fc39ac254742b0ccfc552c1fe",
+      "after": "f683582084ca65cbf5edc33fa40b401465ed7c8f75938b39636b067dd4a2d867"
+    }
+  },
+  "new": [
+    "ACTA_CIERRE_PROYECTO_EDUANALYTICS.md",
+    "ENTREGABLES/edu_analitycs_Regresion_Logistica_presentacion.ipynb",
+    "ENTREGABLES/edu_analitycs_arbol_decision_clasificacion_presentacion.ipynb",
+    "ENTREGABLES/h3_03_evaluacion1_grupal_proyecto_crisp_presentacion.ipynb",
+    "INFORME_CORRECCIONES_Y_ALINEACION_EDUANALYTICS.md",
+    "INFORME_VERIFICACION_FINAL_EDUANALYTICS.md",
+    "app/methodology.py",
+    "tests/test_cierre.py",
+    "tools/evidencia_despliegue.py",
+    "tools/verificar_integridad.py",
+    "wrangler/06_DESPLIEGUE/artefactos/cierre_20261202/auditoria_final.json",
+    "wrangler/06_DESPLIEGUE/artefactos/cierre_20261202/navegador/evaluacion-1366.png",
+    "wrangler/06_DESPLIEGUE/artefactos/cierre_20261202/navegador/evaluacion-390.png",
+    "wrangler/06_DESPLIEGUE/artefactos/cierre_20261202/navegador/inicio-1366.png",
+    "wrangler/06_DESPLIEGUE/artefactos/cierre_20261202/navegador/inicio-390.png",
+    "wrangler/06_DESPLIEGUE/artefactos/cierre_20261202/navegador/metodologia-1366.png",
+    "wrangler/06_DESPLIEGUE/artefactos/cierre_20261202/navegador/metodologia-390.png",
+    "wrangler/06_DESPLIEGUE/artefactos/cierre_20261202/navegador/navegador.json",
+    "wrangler/06_DESPLIEGUE/artefactos/cierre_20261202/navegador/simulador.png",
+    "wrangler/06_DESPLIEGUE/artefactos/cierre_20261202/verificacion.json",
+    "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/docs/INFORMACION_GENERAL_PROYECTO_EDUANALYTICS.md",
+    "wrangler/06_DESPLIEGUE/historico/primera_entrega_local/01_despliegue.ipynb"
+  ],
+  "markdown": {
+    "ACTA_CIERRE_PROYECTO_EDUANALYTICS.md": "vigente",
+    "INFORME_AUDITORIA_INTEGRAL_EDUANALYTICS.md": "histórico",
+    "INFORME_CORRECCIONES_Y_ALINEACION_EDUANALYTICS.md": "vigente",
+    "INFORME_VERIFICACION_FINAL_EDUANALYTICS.md": "vigente",
+    "README.md": "vigente",
+    "deployment/README.md": "vigente",
+    "docs/DICCIONARIO_DATOS.md": "vigente",
+    "docs/ENTORNO_PROYECTO.md": "vigente",
+    "docs/INFORMACION_GENERAL_PROYECTO_EDUANALYTICS.md": "vigente",
+    "docs/PROCEDENCIA_DATASET.md": "vigente",
+    "docs/VERIFICACION_FASES_1_2_3.md": "histórico",
+    "wrangler/03_PREPARACION_DATOS/artefactos/INSTRUCCIONES_FASE4.md": "vigente",
+    "wrangler/04_MODELADO/INFORME_FASE4_MODELADO.md": "histórico",
+    "wrangler/04_MODELADO/README_FASE4.md": "histórico",
+    "wrangler/04_MODELADO/artefactos/3db94eb69df3c875/publicacion/wrangler/04_MODELADO/INFORME_FASE4_MODELADO.md": "instantánea de reproducción",
+    "wrangler/04_MODELADO/artefactos/3db94eb69df3c875/publicacion/wrangler/04_MODELADO/README_FASE4.md": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/INFORME_FINAL_FASE_5.md": "vigente",
+    "wrangler/05_EVALUACION/README.md": "vigente",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/README.md": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/docs/ENTORNO_PROYECTO.md": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/docs/INFORMACION_GENERAL_PROYECTO_EDUANALYTICS.md": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/docs/PROCEDENCIA_DATASET.md": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/wrangler/05_EVALUACION/INFORME_FINAL_FASE_5.md": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/wrangler/05_EVALUACION/README.md": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/wrangler/05_EVALUACION/informes/analisis_errores.md": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/wrangler/05_EVALUACION/informes/auditoria_fase_4.md": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/wrangler/05_EVALUACION/informes/cumplimiento_objetivos.md": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/wrangler/05_EVALUACION/informes/decision_despliegue.md": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/wrangler/05_EVALUACION/informes/evaluacion_kmeans.md": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/wrangler/05_EVALUACION/informes/evaluacion_modelos.md": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/wrangler/05_EVALUACION/informes/evaluacion_variables.md": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/wrangler/05_EVALUACION/informes/limitaciones.md": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/informes/analisis_errores.md": "histórico",
+    "wrangler/05_EVALUACION/informes/auditoria_fase_4.md": "histórico",
+    "wrangler/05_EVALUACION/informes/comparacion_iteraciones.md": "vigente",
+    "wrangler/05_EVALUACION/informes/cumplimiento_objetivos.md": "histórico",
+    "wrangler/05_EVALUACION/informes/decision_despliegue.md": "histórico",
+    "wrangler/05_EVALUACION/informes/decision_despliegue_iteracion_2.md": "vigente",
+    "wrangler/05_EVALUACION/informes/evaluacion_kmeans.md": "histórico",
+    "wrangler/05_EVALUACION/informes/evaluacion_modelos.md": "histórico",
+    "wrangler/05_EVALUACION/informes/evaluacion_variables.md": "histórico",
+    "wrangler/05_EVALUACION/informes/limitaciones.md": "histórico",
+    "wrangler/05_EVALUACION/informes/nuevos_criterios.md": "vigente",
+    "wrangler/05_EVALUACION/informes/segunda_optimizacion.md": "histórico",
+    "wrangler/06_DESPLIEGUE/CONCLUSIONES.md": "vigente",
+    "wrangler/06_DESPLIEGUE/INFORME_FASE_6.md": "vigente",
+    "wrangler/06_DESPLIEGUE/INFORME_FINAL_PROYECTO.md": "vigente",
+    "wrangler/06_DESPLIEGUE/INFORME_PRUEBAS.md": "vigente",
+    "wrangler/06_DESPLIEGUE/MANUAL_TECNICO.md": "vigente",
+    "wrangler/06_DESPLIEGUE/MANUAL_USUARIO.md": "vigente",
+    "wrangler/06_DESPLIEGUE/PLAN_DESPLIEGUE.md": "vigente",
+    "wrangler/06_DESPLIEGUE/PLAN_MANTENIMIENTO.md": "vigente",
+    "wrangler/06_DESPLIEGUE/README.md": "vigente",
+    "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md": "instantánea de reproducción",
+    "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/docs/INFORMACION_GENERAL_PROYECTO_EDUANALYTICS.md": "instantánea de reproducción"
+  },
+  "notebooks": {
+    "ENTREGABLES/edu_analitycs_Regresion_Logistica.ipynb": "histórico",
+    "ENTREGABLES/edu_analitycs_Regresion_Logistica_presentacion.ipynb": "complementario",
+    "ENTREGABLES/edu_analitycs_arbol_decision_clasificacion.ipynb": "histórico",
+    "ENTREGABLES/edu_analitycs_arbol_decision_clasificacion_presentacion.ipynb": "complementario",
+    "ENTREGABLES/h3_03_evaluacion1_grupal_proyecto_crisp.ipynb": "histórico",
+    "ENTREGABLES/h3_03_evaluacion1_grupal_proyecto_crisp_presentacion.ipynb": "complementario",
+    "docs/notebook_eduanalytics_md.ipynb": "complementario",
+    "edu_analitycs_clusterizacion_kmeans.ipynb": "complementario",
+    "wrangler/01_ENTENDIMIENTO_NEGOCIO/01_entendimiento_negocio.ipynb": "vigente",
+    "wrangler/02_COMPRENSION_DATOS/02_comprension_datos_eda.ipynb": "vigente",
+    "wrangler/03_PREPARACION_DATOS/03_preparacion_datos.ipynb": "vigente",
+    "wrangler/04_MODELADO/00_diseno_experimental_y_linea_base.ipynb": "histórico",
+    "wrangler/04_MODELADO/01_regresion_logistica.ipynb": "histórico",
+    "wrangler/04_MODELADO/02_arbol_decision.ipynb": "histórico",
+    "wrangler/04_MODELADO/03_random_forest.ipynb": "histórico",
+    "wrangler/04_MODELADO/04_analisis_sensibilidad.ipynb": "histórico",
+    "wrangler/04_MODELADO/05_comparacion_y_seleccion.ipynb": "histórico",
+    "wrangler/04_MODELADO/06_modelo_final_y_prueba.ipynb": "histórico",
+    "wrangler/04_MODELADO/artefactos/3db94eb69df3c875/publicacion/wrangler/04_MODELADO/00_diseno_experimental_y_linea_base.ipynb": "instantánea de reproducción",
+    "wrangler/04_MODELADO/artefactos/3db94eb69df3c875/publicacion/wrangler/04_MODELADO/01_regresion_logistica.ipynb": "instantánea de reproducción",
+    "wrangler/04_MODELADO/artefactos/3db94eb69df3c875/publicacion/wrangler/04_MODELADO/02_arbol_decision.ipynb": "instantánea de reproducción",
+    "wrangler/04_MODELADO/artefactos/3db94eb69df3c875/publicacion/wrangler/04_MODELADO/03_random_forest.ipynb": "instantánea de reproducción",
+    "wrangler/04_MODELADO/artefactos/3db94eb69df3c875/publicacion/wrangler/04_MODELADO/04_analisis_sensibilidad.ipynb": "instantánea de reproducción",
+    "wrangler/04_MODELADO/artefactos/3db94eb69df3c875/publicacion/wrangler/04_MODELADO/05_comparacion_y_seleccion.ipynb": "instantánea de reproducción",
+    "wrangler/04_MODELADO/artefactos/3db94eb69df3c875/publicacion/wrangler/04_MODELADO/06_modelo_final_y_prueba.ipynb": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/01_auditoria_y_criterios.ipynb": "histórico",
+    "wrangler/05_EVALUACION/02_evaluacion_historica_errores.ipynb": "histórico",
+    "wrangler/05_EVALUACION/03_optimizacion_y_validacion.ipynb": "histórico",
+    "wrangler/05_EVALUACION/04_evaluacion_kmeans.ipynb": "histórico",
+    "wrangler/05_EVALUACION/05_dictamen_y_cierre.ipynb": "histórico",
+    "wrangler/05_EVALUACION/06_segunda_optimizacion.ipynb": "vigente",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/docs/notebook_eduanalytics_md.ipynb": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/wrangler/05_EVALUACION/01_auditoria_y_criterios.ipynb": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/wrangler/05_EVALUACION/02_evaluacion_historica_errores.ipynb": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/wrangler/05_EVALUACION/03_optimizacion_y_validacion.ipynb": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/wrangler/05_EVALUACION/04_evaluacion_kmeans.ipynb": "instantánea de reproducción",
+    "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/wrangler/05_EVALUACION/05_dictamen_y_cierre.ipynb": "instantánea de reproducción",
+    "wrangler/06_DESPLIEGUE/01_despliegue.ipynb": "vigente",
+    "wrangler/06_DESPLIEGUE/historico/primera_entrega_local/01_despliegue.ipynb": "instantánea de reproducción"
+  },
+  "links": [
+    {
+      "file": "wrangler/04_MODELADO/artefactos/3db94eb69df3c875/publicacion/wrangler/04_MODELADO/INFORME_FASE4_MODELADO.md",
+      "line": 47,
+      "destination": "figuras/3db94eb69df3c875/principal_logistica_confusion.png",
+      "archive": true
+    },
+    {
+      "file": "wrangler/04_MODELADO/artefactos/3db94eb69df3c875/publicacion/wrangler/04_MODELADO/INFORME_FASE4_MODELADO.md",
+      "line": 59,
+      "destination": "figuras/3db94eb69df3c875/principal_arbol_confusion.png",
+      "archive": true
+    },
+    {
+      "file": "wrangler/04_MODELADO/artefactos/3db94eb69df3c875/publicacion/wrangler/04_MODELADO/INFORME_FASE4_MODELADO.md",
+      "line": 71,
+      "destination": "figuras/3db94eb69df3c875/principal_random_forest_confusion.png",
+      "archive": true
+    },
+    {
+      "file": "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/README.md",
+      "line": 129,
+      "destination": "ENTREGABLES/",
+      "archive": true
+    },
+    {
+      "file": "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/README.md",
+      "line": 130,
+      "destination": "ENTREGABLES/edu_analitycs_arbol_decision_clasificacion.ipynb",
+      "archive": true
+    },
+    {
+      "file": "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/README.md",
+      "line": 131,
+      "destination": "ENTREGABLES/edu_analitycs_Regresion_Logistica.ipynb",
+      "archive": true
+    },
+    {
+      "file": "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/README.md",
+      "line": 132,
+      "destination": "ENTREGABLES/h3_03_evaluacion1_grupal_proyecto_crisp.ipynb",
+      "archive": true
+    },
+    {
+      "file": "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/README.md",
+      "line": 156,
+      "destination": "docs/DICCIONARIO_DATOS.md",
+      "archive": true
+    },
+    {
+      "file": "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/README.md",
+      "line": 157,
+      "destination": "docs/VERIFICACION_FASES_1_2_3.md",
+      "archive": true
+    },
+    {
+      "file": "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/README.md",
+      "line": 158,
+      "destination": "wrangler/04_MODELADO/README_FASE4.md",
+      "archive": true
+    },
+    {
+      "file": "wrangler/05_EVALUACION/historico/4eed4b60785c35d4/docs/notebook_eduanalytics_md.ipynb",
+      "line": 48,
+      "destination": "docs/PROCEDENCIA_DATASET.md",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 27,
+      "destination": "docs/notebook_eduanalytics_md.ipynb",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 128,
+      "destination": "docs/notebook_eduanalytics_md.ipynb",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 129,
+      "destination": "ENTREGABLES/",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 130,
+      "destination": "ENTREGABLES/edu_analitycs_arbol_decision_clasificacion.ipynb",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 131,
+      "destination": "ENTREGABLES/edu_analitycs_Regresion_Logistica.ipynb",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 132,
+      "destination": "ENTREGABLES/h3_03_evaluacion1_grupal_proyecto_crisp.ipynb",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 133,
+      "destination": "wrangler/",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 155,
+      "destination": "docs/notebook_eduanalytics_md.ipynb",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 156,
+      "destination": "docs/DICCIONARIO_DATOS.md",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 157,
+      "destination": "docs/VERIFICACION_FASES_1_2_3.md",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 158,
+      "destination": "wrangler/04_MODELADO/README_FASE4.md",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 162,
+      "destination": "wrangler/05_EVALUACION/README.md",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 163,
+      "destination": "wrangler/05_EVALUACION/INFORME_FINAL_FASE_5.md",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 212,
+      "destination": "wrangler/05_EVALUACION/06_segunda_optimizacion.ipynb",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 213,
+      "destination": "wrangler/05_EVALUACION/INFORME_FINAL_FASE_5.md",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 214,
+      "destination": "wrangler/05_EVALUACION/README.md",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/README.md",
+      "line": 215,
+      "destination": "wrangler/05_EVALUACION/artefactos/ac56acd954f89171/seleccion_final.json",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/docs/INFORMACION_GENERAL_PROYECTO_EDUANALYTICS.md",
+      "line": 87,
+      "destination": "PROCEDENCIA_DATASET.md",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/docs/INFORMACION_GENERAL_PROYECTO_EDUANALYTICS.md",
+      "line": 732,
+      "destination": "../wrangler/05_EVALUACION/INFORME_FINAL_FASE_5.md",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/docs/INFORMACION_GENERAL_PROYECTO_EDUANALYTICS.md",
+      "line": 733,
+      "destination": "../wrangler/05_EVALUACION/README.md",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/docs/INFORMACION_GENERAL_PROYECTO_EDUANALYTICS.md",
+      "line": 752,
+      "destination": "../wrangler/05_EVALUACION/INFORME_FINAL_FASE_5.md",
+      "archive": true
+    },
+    {
+      "file": "wrangler/06_DESPLIEGUE/historico/ac56acd954f89171/docs/INFORMACION_GENERAL_PROYECTO_EDUANALYTICS.md",
+      "line": 752,
+      "destination": "../wrangler/05_EVALUACION/06_segunda_optimizacion.ipynb",
+      "archive": true
+    }
+  ],
+  "markdown_states": {
+    "vigente": 24,
+    "histórico": 13,
+    "instantánea de reproducción": 18
+  },
+  "notebook_states": {
+    "histórico": 15,
+    "complementario": 5,
+    "vigente": 5,
+    "instantánea de reproducción": 14
+  },
+  "new_fits": 0,
+  "timestamp": "2026-12-02T18:47:22.087047+00:00",
+  "git": {
+    "revision": "fa714b73bea68f6994627c90b4bec9f49d311727",
+    "dirty": true,
+    "changed_entries": 10796,
+    "porcelain_sha256": "587778d5a24e2196947d2237fde98675f696f15398abc66ff7f14040fe0e41bb"
+  },
+  "build_identity": "5988eeaa914a1d321e0823af2b385dfaad055562479cc2a7fd6c40ee8343a59c",
+  "close_status": "Conforme para cierre académico local",
+  "findings": {
+    "resolved": 18,
+    "informative_documented": 4,
+    "open": 0
+  },
+  "browser_sha256": "f5df2479f34a224409a361b99d11e09bdcd1c10fcf615e8e03840505522ef851",
+  "verifier_sha256": "2baa5125071cbda764471839f62aa07fc16e32ca60ea6142df0233f74a74ef5b",
+  "fresh_install": {
+    "status": "pass",
+    "python": "3.10.6",
+    "platform": "win32",
+    "source": "PyPI",
+    "pip_check": "No broken requirements found.",
+    "installed_runtime": {
+      "scikit-learn": "1.7.2",
+      "fastapi": "0.162.5",
+      "uvicorn": "0.54.0",
+      "pandas": "2.3.3"
+    },
+    "tests_passed": 63,
+    "pytest": "...............................................................          [100%]\n============================== warnings summary ===============================\n.cache\\cierre\\env-limpio\\lib\\site-packages\\fastapi\\testclient.py:1\n  C:\\md-edu-analytics\\.cache\\cierre\\env-limpio\\lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n63 passed, 1 warning in 12.03s\n",
+    "readiness": "ok",
+    "local_assets": "pass",
+    "inference": {
+      "tree": {
+        "n": 7500,
+        "matrix": [
+          [
+            1448,
+            911,
+            96
+          ],
+          [
+            1162,
+            1506,
+            504
+          ],
+          [
+            253,
+            631,
+            989
+          ]
+        ],
+        "threshold": null,
+        "probabilities": "EXACT",
+        "f2_high": 0.5445435524721947,
+        "model_sha256": "fd1811354dedc641f995274369a9affcefa08b016285eb7a6f71579784774bb8"
+      },
+      "logistic": {
+        "n": 7500,
+        "matrix": [
+          [
+            1185,
+            1170,
+            100
+          ],
+          [
+            857,
+            1789,
+            526
+          ],
+          [
+            155,
+            719,
+            999
+          ]
+        ],
+        "threshold": 0.55,
+        "probabilities": "EXACT",
+        "f2_high": 0.5478775913129319,
+        "model_sha256": "b6f49f11bd854527acd5315e1c8177b976bb049c3ec1dfc881f32d96a4ef7b97"
+      },
+      "kmeans": {
+        "n": 50000,
+        "assignments": "EXACT",
+        "fit_performed": false
+      }
+    }
+  },
+  "notebook_checks": {
+    "wrangler/01_ENTENDIMIENTO_NEGOCIO/01_entendimiento_negocio.ipynb": {
+      "status": "pass",
+      "code_cells": 4,
+      "saved": false
+    },
+    "wrangler/02_COMPRENSION_DATOS/02_comprension_datos_eda.ipynb": {
+      "status": "pass",
+      "code_cells": 20,
+      "saved": false
+    }
+  },
+  "host_measurements": {
+    "platform": "Windows",
+    "command": "python -m uvicorn app.main:app",
+    "startup_seconds": 4.051075399998808,
+    "listen": "http://127.0.0.1:8930",
+    "latency_warm_ms": {
+      "dashboard": 2.42,
+      "readiness": 15.39,
+      "history": 15.79,
+      "profiles": 11.29,
+      "filtered": 7.53,
+      "simulation": 45.11
+    },
+    "rss_mib": 155.2
+  },
+  "demos": {
+    "static_path": ".cache/pages-cierre/eduanalytics",
+    "files": 16,
+    "snapshot_sha256": "669ac49055b25db082f4c2d4c97c53fa4cf338f6f25ac9dd0cfce2c6db43ace5",
+    "local_url": "http://127.0.0.1:8002",
+    "readiness": {
+      "status": "ok",
+      "models": {
+        "tree": true,
+        "logistic": true
+      },
+      "mode": "academic",
+      "components": {
+        "dataset": true,
+        "profiles": true,
+        "evaluation": true,
+        "simulation_examples": true,
+        "frontend": true
+      }
+    }
+  },
+  "docker": {
+    "client": "29.7.2",
+    "daemon_available": false,
+    "container_test": "pending"
+  },
+  "persistence": {
+    "windows_script": "ExecutionPolicy restringió start.ps1. Uvicorn directo pasó.",
+    "historical_experiments_retrained": false,
+    "public_deployment": false
+  }
+}
