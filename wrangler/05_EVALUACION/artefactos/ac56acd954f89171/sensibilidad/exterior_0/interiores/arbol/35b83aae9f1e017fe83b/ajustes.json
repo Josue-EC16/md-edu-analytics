@@ -1,0 +1,67 @@
+{
+  "complexity": null,
+  "config_key": "35b83aae9f1e017fe83b",
+  "converged": true,
+  "family": "arbol",
+  "fit_seconds_new": 0.0,
+  "folds": [
+    {
+      "fit_seconds": 0.10443709999981365,
+      "fold": 0,
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "57137505184f0a99f5869699d601eafb7a23b2f1af6fbe65e231011d83077ccd",
+      "train_rows": 18666,
+      "validation_row_id_sha256": "6873e0c10db8e36b39e18f66c4bdccd3cf8d6980c36f78f8c2e27ad63eca624d",
+      "validation_rows": 9334
+    },
+    {
+      "fit_seconds": 0.09968959999969229,
+      "fold": 1,
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "384dd075b995b8073edca5c4e206bdf568052683aada81a5e8c0079ff5f3a032",
+      "train_rows": 18667,
+      "validation_row_id_sha256": "893009d793ee2de0bbb82b3a4254f79a2e0751c8ec1cd9462fa5f0649c3610e2",
+      "validation_rows": 9333
+    },
+    {
+      "fit_seconds": 0.09940719999940484,
+      "fold": 2,
+      "overlap": 0,
+      "preprocessing_train_only": true,
+      "train_row_id_sha256": "28b37e7929219bffbf36c6e9e496decb727607c968274d7cb4baa3d3b65f2e6d",
+      "train_rows": 18667,
+      "validation_row_id_sha256": "9005e61201beb3fb91f95101b79784e8412752ec994925fdf483b8e1f0b96843",
+      "validation_rows": 9333
+    }
+  ],
+  "historical_fit_seconds": 0.3035338999989108,
+  "new_fits": 0,
+  "origin": "wrangler/05_EVALUACION/artefactos/4eed4b60785c35d4/sensibilidad/exterior_0/interiores/arbol/12",
+  "origin_receipt_sha256": "c809af552b7b7eb05f5e1afe7c3a0c4c09c1697641af8e53000465627513f807",
+  "params": {
+    "ccp_alpha": 0.001,
+    "class_weight": {
+      "High": 2.0,
+      "Low": 1.0,
+      "Medium": 1.0
+    },
+    "criterion": "gini",
+    "max_depth": 12,
+    "max_features": null,
+    "min_samples_leaf": 25,
+    "min_samples_split": 10
+  },
+  "positions_sha256": "ba337272167724da21bf064588e3b1b62bb12d215d53b404f614614e6a25c21d",
+  "probability_classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "reuse_evidence": "same input hashes, scenario, positions, inner folds, effective pipeline parameters, seed, versions and class order; selection policy differs",
+  "reused": true,
+  "reused_fits": 3,
+  "scenario": "sensibilidad",
+  "stage": "exterior_0"
+}

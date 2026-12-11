@@ -1,0 +1,71 @@
+{
+  "families": {
+    "arbol": {
+      "config_index": 0,
+      "feasible_inner": false,
+      "params": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2
+      },
+      "scores": {
+        "accuracy": 0.5163214285714286,
+        "config_index": 0,
+        "family": "arbol",
+        "feasible": false,
+        "fit_seconds": 0.1947290999996767,
+        "fn_high": 3657,
+        "fp_high": 1976,
+        "macro_f1": 0.5185217298032119,
+        "params": "{\"ccp_alpha\":0.0,\"class_weight\":null,\"criterion\":\"gini\",\"max_depth\":5,\"min_samples_leaf\":10,\"min_samples_split\":2}",
+        "precision_high": 0.6280120481927711,
+        "recall_high": 0.477048477048477,
+        "scenario": "sensibilidad",
+        "stage": "exterior_1",
+        "threshold": "argmax"
+      },
+      "threshold": null
+    },
+    "logistica": {
+      "config_index": 11,
+      "feasible_inner": true,
+      "params": {
+        "C": 10,
+        "class_weight": {
+          "High": 4,
+          "Low": 1,
+          "Medium": 1
+        }
+      },
+      "scores": {
+        "accuracy": 0.5331071428571429,
+        "config_index": 11,
+        "family": "logistica",
+        "feasible": true,
+        "fit_seconds": 0.18327950000002602,
+        "fn_high": 3203,
+        "fp_high": 2438,
+        "macro_f1": 0.5385806532297116,
+        "params": "{\"C\":10,\"class_weight\":{\"High\":4,\"Low\":1,\"Medium\":1}}",
+        "precision_high": 0.6085420680796403,
+        "recall_high": 0.541970541970542,
+        "scenario": "sensibilidad",
+        "stage": "exterior_1",
+        "threshold": "0.7"
+      },
+      "threshold": 0.7
+    }
+  },
+  "reference_inner": {
+    "accuracy": 0.5371428571428571,
+    "fn_high": 3726,
+    "fp_high": 1602,
+    "macro_f1": 0.5381426921741729,
+    "precision_high": 0.6709796672828097,
+    "recall_high": 0.4671814671814672
+  },
+  "scores_sha256": "aababa9f06c9aa7404bccf3d153d88673dd80f017c7f3c75170d19b7d145f073"
+}

@@ -1,0 +1,635 @@
+{
+  "family": "arbol",
+  "local_candidates": [
+    {
+      "ccp_alpha": 0.0001,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 4,
+      "max_features": null,
+      "min_samples_leaf": 25,
+      "min_samples_split": 10
+    },
+    {
+      "ccp_alpha": 0.0001,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 5,
+      "max_features": "sqrt",
+      "min_samples_leaf": 25,
+      "min_samples_split": 10
+    },
+    {
+      "ccp_alpha": 0.0001,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 5,
+      "max_features": null,
+      "min_samples_leaf": 15,
+      "min_samples_split": 10
+    },
+    {
+      "ccp_alpha": 0.0001,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 5,
+      "max_features": null,
+      "min_samples_leaf": 25,
+      "min_samples_split": 20
+    },
+    {
+      "ccp_alpha": 0.0001,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 5,
+      "max_features": null,
+      "min_samples_leaf": 25,
+      "min_samples_split": 5
+    },
+    {
+      "ccp_alpha": 0.0001,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 5,
+      "max_features": null,
+      "min_samples_leaf": 50,
+      "min_samples_split": 10
+    },
+    {
+      "ccp_alpha": 0.0001,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 6,
+      "max_features": null,
+      "min_samples_leaf": 25,
+      "min_samples_split": 10
+    },
+    {
+      "ccp_alpha": 0.0001,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "gini",
+      "max_depth": 5,
+      "max_features": null,
+      "min_samples_leaf": 25,
+      "min_samples_split": 10
+    },
+    {
+      "ccp_alpha": 0.0001,
+      "class_weight": {
+        "High": 1.5,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 4,
+      "max_features": null,
+      "min_samples_leaf": 25,
+      "min_samples_split": 10
+    },
+    {
+      "ccp_alpha": 0.0001,
+      "class_weight": {
+        "High": 1.5,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 5,
+      "max_features": "sqrt",
+      "min_samples_leaf": 25,
+      "min_samples_split": 10
+    },
+    {
+      "ccp_alpha": 0.0001,
+      "class_weight": {
+        "High": 1.5,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 5,
+      "max_features": null,
+      "min_samples_leaf": 15,
+      "min_samples_split": 10
+    },
+    {
+      "ccp_alpha": 0.0001,
+      "class_weight": {
+        "High": 1.5,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 5,
+      "max_features": null,
+      "min_samples_leaf": 25,
+      "min_samples_split": 20
+    },
+    {
+      "ccp_alpha": 0.0001,
+      "class_weight": {
+        "High": 1.5,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 5,
+      "max_features": null,
+      "min_samples_leaf": 25,
+      "min_samples_split": 5
+    },
+    {
+      "ccp_alpha": 0.0001,
+      "class_weight": {
+        "High": 1.5,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 5,
+      "max_features": null,
+      "min_samples_leaf": 50,
+      "min_samples_split": 10
+    },
+    {
+      "ccp_alpha": 0.0001,
+      "class_weight": {
+        "High": 1.5,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 6,
+      "max_features": null,
+      "min_samples_leaf": 25,
+      "min_samples_split": 10
+    },
+    {
+      "ccp_alpha": 0.0001,
+      "class_weight": {
+        "High": 1.5,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "gini",
+      "max_depth": 5,
+      "max_features": null,
+      "min_samples_leaf": 25,
+      "min_samples_split": 10
+    },
+    {
+      "ccp_alpha": 0.0005,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": 12,
+      "max_features": null,
+      "min_samples_leaf": 100,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.0005,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 5,
+      "max_features": null,
+      "min_samples_leaf": 25,
+      "min_samples_split": 10
+    },
+    {
+      "ccp_alpha": 0.0005,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 8,
+      "max_features": null,
+      "min_samples_leaf": 75,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.0005,
+      "class_weight": {
+        "High": 1.5,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 5,
+      "max_features": null,
+      "min_samples_leaf": 25,
+      "min_samples_split": 10
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": "balanced",
+      "criterion": "entropy",
+      "max_depth": 8,
+      "max_features": null,
+      "min_samples_leaf": 75,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": "balanced",
+      "criterion": "gini",
+      "max_depth": 12,
+      "max_features": null,
+      "min_samples_leaf": 100,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": null,
+      "criterion": "entropy",
+      "max_depth": 12,
+      "max_features": null,
+      "min_samples_leaf": 100,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": null,
+      "criterion": "entropy",
+      "max_depth": 8,
+      "max_features": null,
+      "min_samples_leaf": 75,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": 10,
+      "max_features": null,
+      "min_samples_leaf": 100,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": 12,
+      "max_features": "sqrt",
+      "min_samples_leaf": 100,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": 12,
+      "max_features": null,
+      "min_samples_leaf": 100,
+      "min_samples_split": 5
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": 12,
+      "max_features": null,
+      "min_samples_leaf": 75,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": 15,
+      "max_features": null,
+      "min_samples_leaf": 100,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 10,
+      "max_features": null,
+      "min_samples_leaf": 75,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 7,
+      "max_features": null,
+      "min_samples_leaf": 75,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 8,
+      "max_features": "sqrt",
+      "min_samples_leaf": 75,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 8,
+      "max_features": null,
+      "min_samples_leaf": 100,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 8,
+      "max_features": null,
+      "min_samples_leaf": 50,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 8,
+      "max_features": null,
+      "min_samples_leaf": 75,
+      "min_samples_split": 5
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "gini",
+      "max_depth": 12,
+      "max_features": null,
+      "min_samples_leaf": 100,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "gini",
+      "max_depth": 8,
+      "max_features": null,
+      "min_samples_leaf": 75,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 0.001,
+      "class_weight": {
+        "High": 1.5,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 8,
+      "max_features": null,
+      "min_samples_leaf": 75,
+      "min_samples_split": 2
+    },
+    {
+      "ccp_alpha": 5e-05,
+      "class_weight": {
+        "High": 1.25,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 5,
+      "max_features": null,
+      "min_samples_leaf": 25,
+      "min_samples_split": 10
+    },
+    {
+      "ccp_alpha": 5e-05,
+      "class_weight": {
+        "High": 1.5,
+        "Low": 1.0,
+        "Medium": 1.0
+      },
+      "criterion": "entropy",
+      "max_depth": 5,
+      "max_features": null,
+      "min_samples_leaf": 25,
+      "min_samples_split": 10
+    }
+  ],
+  "reference": {
+    "accuracy": 0.5363928571428571,
+    "f1_high": 0.5533456935782909,
+    "f1_low": 0.5179601393409856,
+    "f1_medium": 0.5409608233482327,
+    "f2_high": 0.4997716547419699,
+    "fn_high": 3710,
+    "fp_high": 1590,
+    "macro_f1": 0.5374222187558364,
+    "precision_high": 0.6737122922224502,
+    "precision_low": 0.5435043144774688,
+    "precision_medium": 0.48711357640533043,
+    "recall_high": 0.4694694694694695,
+    "recall_low": 0.49470928329878916,
+    "recall_medium": 0.6081925675675676,
+    "threshold": null
+  },
+  "scenario": "sensibilidad",
+  "seed_rows": [
+    {
+      "accuracy": 0.5193928571428571,
+      "complexity": [
+        7.333333333333333,
+        43.0,
+        22.0
+      ],
+      "config_key": "5456f78381bf8448c871",
+      "converged": true,
+      "f1_high": 0.5670932638516362,
+      "f1_low": 0.4965493834144134,
+      "f1_medium": 0.5107426898270881,
+      "f2_high": 0.5436699188903256,
+      "family": "arbol",
+      "feasible": false,
+      "fit_seconds_new": 0.26922799999920244,
+      "fn_high": 3293,
+      "fp_high": 2356,
+      "level": "broad",
+      "macro_f1": 0.5247951123643793,
+      "params": "{\"ccp_alpha\":0.001,\"class_weight\":{\"High\":1.25,\"Low\":1.0,\"Medium\":1.0},\"criterion\":\"entropy\",\"max_depth\":8,\"max_features\":null,\"min_samples_leaf\":75,\"min_samples_split\":2}",
+      "precision_high": 0.6109643328929987,
+      "precision_low": 0.5156855833627071,
+      "precision_medium": 0.48045857217300675,
+      "recall_high": 0.5291005291005291,
+      "recall_low": 0.47878258972401005,
+      "recall_medium": 0.5451013513513514,
+      "reused": false,
+      "scenario": "sensibilidad",
+      "stage": "exterior_0",
+      "threshold": null
+    },
+    {
+      "accuracy": 0.5128571428571429,
+      "complexity": [
+        5.0,
+        63.0,
+        32.0
+      ],
+      "config_key": "048cbd1faf176555cea1",
+      "converged": true,
+      "f1_high": 0.5712166172106825,
+      "f1_low": 0.5047454702329595,
+      "f1_medium": 0.48631965298631963,
+      "f2_high": 0.5586348994457181,
+      "family": "arbol",
+      "feasible": false,
+      "fit_seconds_new": 0.20873310000024503,
+      "fn_high": 3143,
+      "fp_high": 2637,
+      "level": "broad",
+      "macro_f1": 0.5207605801433205,
+      "params": "{\"ccp_alpha\":0.0001,\"class_weight\":{\"High\":1.5,\"Low\":1.0,\"Medium\":1.0},\"criterion\":\"entropy\",\"max_depth\":5,\"max_features\":null,\"min_samples_leaf\":25,\"min_samples_split\":10}",
+      "precision_high": 0.5934946816710344,
+      "precision_low": 0.49909352671430096,
+      "precision_medium": 0.48038892551087675,
+      "recall_high": 0.5505505505505506,
+      "recall_low": 0.5105268899312753,
+      "recall_medium": 0.49239864864864863,
+      "reused": false,
+      "scenario": "sensibilidad",
+      "stage": "exterior_0",
+      "threshold": null
+    },
+    {
+      "accuracy": 0.5144642857142857,
+      "complexity": [
+        5.0,
+        63.0,
+        32.0
+      ],
+      "config_key": "bad0f1dcba4fea5f96df",
+      "converged": true,
+      "f1_high": 0.5695414515639234,
+      "f1_low": 0.4816933638443936,
+      "f1_medium": 0.5084424806690864,
+      "f2_high": 0.549178647770197,
+      "family": "arbol",
+      "feasible": false,
+      "fit_seconds_new": 0.2146231999995507,
+      "fn_high": 3242,
+      "fp_high": 2428,
+      "level": "broad",
+      "macro_f1": 0.5198924320258012,
+      "params": "{\"ccp_alpha\":0.0001,\"class_weight\":{\"High\":1.25,\"Low\":1.0,\"Medium\":1.0},\"criterion\":\"entropy\",\"max_depth\":5,\"max_features\":null,\"min_samples_leaf\":25,\"min_samples_split\":10}",
+      "precision_high": 0.6070561579543615,
+      "precision_low": 0.506435703115602,
+      "precision_medium": 0.47705063665975717,
+      "recall_high": 0.5363935363935364,
+      "recall_low": 0.45925602705356167,
+      "recall_medium": 0.5442567567567568,
+      "reused": false,
+      "scenario": "sensibilidad",
+      "stage": "exterior_0",
+      "threshold": null
+    },
+    {
+      "accuracy": 0.5125714285714286,
+      "complexity": [
+        4.666666666666667,
+        21.666666666666668,
+        11.333333333333334
+      ],
+      "config_key": "427c64c960a2d1e0aa3c",
+      "converged": true,
+      "f1_high": 0.5537016037583022,
+      "f1_low": 0.5262682069311904,
+      "f1_medium": 0.47970013477088946,
+      "f2_high": 0.512828207051763,
+      "family": "arbol",
+      "feasible": false,
+      "fit_seconds_new": 0.0,
+      "fn_high": 3575,
+      "fp_high": 1935,
+      "level": "broad",
+      "macro_f1": 0.5198899818201274,
+      "params": "{\"ccp_alpha\":0.001,\"class_weight\":null,\"criterion\":\"gini\",\"max_depth\":12,\"max_features\":null,\"min_samples_leaf\":100,\"min_samples_split\":2}",
+      "precision_high": 0.6385204558191668,
+      "precision_low": 0.48766638741506096,
+      "precision_medium": 0.4784106182795699,
+      "recall_high": 0.48877448877448876,
+      "recall_low": 0.5715064906730665,
+      "recall_medium": 0.4809966216216216,
+      "reused": true,
+      "scenario": "sensibilidad",
+      "stage": "exterior_0",
+      "threshold": null
+    }
+  ],
+  "source": "interior predictions only",
+  "stage": "exterior_0"
+}

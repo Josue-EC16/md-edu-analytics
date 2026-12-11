@@ -1,0 +1,71 @@
+{
+  "families": {
+    "arbol": {
+      "config_index": 0,
+      "feasible_inner": false,
+      "params": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2
+      },
+      "scores": {
+        "accuracy": 0.51875,
+        "config_index": 0,
+        "family": "arbol",
+        "feasible": false,
+        "fit_seconds": 0.20513169999958336,
+        "fn_high": 3620,
+        "fp_high": 1892,
+        "macro_f1": 0.5243734433501414,
+        "params": "{\"ccp_alpha\":0.0,\"class_weight\":null,\"criterion\":\"gini\",\"max_depth\":5,\"min_samples_leaf\":10,\"min_samples_split\":2}",
+        "precision_high": 0.6406457739791073,
+        "recall_high": 0.4823394823394823,
+        "scenario": "sensibilidad",
+        "stage": "exterior_3",
+        "threshold": "argmax"
+      },
+      "threshold": null
+    },
+    "logistica": {
+      "config_index": 10,
+      "feasible_inner": true,
+      "params": {
+        "C": 10,
+        "class_weight": {
+          "High": 2,
+          "Low": 1,
+          "Medium": 1
+        }
+      },
+      "scores": {
+        "accuracy": 0.5328928571428572,
+        "config_index": 10,
+        "family": "logistica",
+        "feasible": true,
+        "fit_seconds": 0.19841539999924862,
+        "fn_high": 3263,
+        "fp_high": 2269,
+        "macro_f1": 0.5377795611859003,
+        "params": "{\"C\":10,\"class_weight\":{\"High\":2,\"Low\":1,\"Medium\":1}}",
+        "precision_high": 0.6217702950491749,
+        "recall_high": 0.5333905333905334,
+        "scenario": "sensibilidad",
+        "stage": "exterior_3",
+        "threshold": "0.55"
+      },
+      "threshold": 0.55
+    }
+  },
+  "reference_inner": {
+    "accuracy": 0.5357857142857143,
+    "fn_high": 3677,
+    "fp_high": 1604,
+    "macro_f1": 0.537274748194685,
+    "precision_high": 0.6739837398373983,
+    "recall_high": 0.4741884741884742
+  },
+  "scores_sha256": "d4404057f7787f5fc16bea3605053086e553c0c264c2fe079e3054cef2cac78b"
+}

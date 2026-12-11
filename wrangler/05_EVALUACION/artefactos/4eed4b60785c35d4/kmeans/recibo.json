@@ -1,0 +1,13 @@
+{
+  "files": {
+    "asignaciones.csv": "5f5d4fd72651bbdf5610fab7a3526bb1b6fc02a15340adcc77908155ee0694af",
+    "centroides.csv": "89c88875d0a3364c296048281f52ed00ade0057b36b4fee41c6b846bd79eaed9",
+    "distribucion_riesgo.csv": "cb7642cabf21123191208976255203396101967ceeba9a341a568cb17445362d",
+    "estabilidad.csv": "1c8334dc762949fb7b6d010181060ec32e0c2d3b1a8dab3c5e193409991b93a6",
+    "evaluacion.json": "6400f59befdb32821541bfc1258a37b769ba202b87933041f5141add4c6b2e45",
+    "evaluacion_clusters.csv": "7fdddc9e888a850a7fbca07d535534121728cff015ce3318e4ad091e33382cb0",
+    "perfiles_clusters.csv": "040edfd408279b6e9d0b254779f91e65f8272531717cbf6de0b4dcace56c296a",
+    "segmentacion_descriptiva.joblib": "68c011dc105efe9c04a1c2eb580d3f4ff085f44e14bc49b3a05058edd0d2560f",
+    "silhouette_muestra.csv": "610fb1e44a1c46a7e1a2a85be826a0c8164d89ef7c58526890aede425abdb833"
+  }
+}

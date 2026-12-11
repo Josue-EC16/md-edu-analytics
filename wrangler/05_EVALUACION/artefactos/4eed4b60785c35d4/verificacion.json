@@ -1,0 +1,83 @@
+{
+  "confirmation_refits": 6,
+  "criteria_and_exports": "PASS",
+  "data_integrity": {
+    "classes": {
+      "High": 12487,
+      "Low": 16369,
+      "Medium": 21144
+    },
+    "dataset": [
+      50000,
+      16
+    ],
+    "kpi_high_percent": 24.974,
+    "membership_order_reconstruction": "EXACT",
+    "partition_rows": [
+      {
+        "High": 8741,
+        "Low": 11458,
+        "Medium": 14801,
+        "partition": "train",
+        "rows": 35000
+      },
+      {
+        "High": 1873,
+        "Low": 2455,
+        "Medium": 3172,
+        "partition": "validation",
+        "rows": 7500
+      },
+      {
+        "High": 1873,
+        "Low": 2456,
+        "Medium": 3171,
+        "partition": "test",
+        "rows": 7500
+      }
+    ],
+    "phase3_artifact_hashes": 8,
+    "phase3_manifest_sha256": "50cd682633fde10258bbb8312d2f88f084077f6f537c17e47b2fe009fd2d3981",
+    "phase4_archived_artifact_hashes": 114,
+    "phase4_manifest_sha256": "4e20cfcacc9a3e23886e10564a53d6445541665620aba8a0ac9267b183004442",
+    "source_sha256": "585c433cf9b447df6812c76dbb6732d2bb663689a7b595a9a4b5d777fea991d5"
+  },
+  "directed_tests": {
+    "class_order": "PASS",
+    "class_weight_high_and_balanced": "PASS",
+    "corrupt_artifact_rejected": "PASS",
+    "fresh_preprocessors": "PASS",
+    "metrics_and_fast_search": "PASS",
+    "no_rounding_approval": "PASS",
+    "precision_undefined": "PASS",
+    "test_guard": "PASS",
+    "threshold_ties_and_boundaries": "PASS",
+    "training_only_scaler_categories": "PASS",
+    "unknown_and_boolean": "PASS"
+  },
+  "experiment_id": "4eed4b60785c35d4",
+  "frozen_before_confirmation": "PASS",
+  "historical_test_policy": "no new candidate inference on test; integrity and historical diagnosis only",
+  "independent_reload": {
+    "approved_final_exports_checked": [],
+    "evaluated_classifiers": [
+      "principal/referencia",
+      "principal/arbol",
+      "principal/logistica",
+      "sensibilidad/referencia",
+      "sensibilidad/arbol",
+      "sensibilidad/logistica"
+    ],
+    "kmeans_assignments": "EXACT",
+    "metrics": "EXACT",
+    "predictions": "EXACT",
+    "probabilities": "EXACT",
+    "process": "independent"
+  },
+  "inner_classifier_fits": 1440,
+  "interior_configurations_checkpoints": 480,
+  "nested_membership_and_coverage": "PASS",
+  "new_random_forest_fits": 0,
+  "outer_classifier_refits": 30,
+  "reference_reproduces_historical_validation": "PASS"
+}

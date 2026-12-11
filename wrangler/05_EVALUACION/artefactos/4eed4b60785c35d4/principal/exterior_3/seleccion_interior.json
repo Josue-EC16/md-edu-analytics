@@ -1,0 +1,71 @@
+{
+  "families": {
+    "arbol": {
+      "config_index": 0,
+      "feasible_inner": false,
+      "params": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2
+      },
+      "scores": {
+        "accuracy": 0.5185,
+        "config_index": 0,
+        "family": "arbol",
+        "feasible": false,
+        "fit_seconds": 0.23174950000156969,
+        "fn_high": 3675,
+        "fp_high": 1786,
+        "macro_f1": 0.5234922770083047,
+        "params": "{\"ccp_alpha\":0.0,\"class_weight\":null,\"criterion\":\"gini\",\"max_depth\":5,\"min_samples_leaf\":10,\"min_samples_split\":2}",
+        "precision_high": 0.6500783699059561,
+        "recall_high": 0.4744744744744745,
+        "scenario": "principal",
+        "stage": "exterior_3",
+        "threshold": "argmax"
+      },
+      "threshold": null
+    },
+    "logistica": {
+      "config_index": 6,
+      "feasible_inner": true,
+      "params": {
+        "C": 1,
+        "class_weight": {
+          "High": 2,
+          "Low": 1,
+          "Medium": 1
+        }
+      },
+      "scores": {
+        "accuracy": 0.5330714285714285,
+        "config_index": 6,
+        "family": "logistica",
+        "feasible": true,
+        "fit_seconds": 0.21799410000039643,
+        "fn_high": 3260,
+        "fp_high": 2273,
+        "macro_f1": 0.5379575433521094,
+        "params": "{\"C\":1,\"class_weight\":{\"High\":2,\"Low\":1,\"Medium\":1}}",
+        "precision_high": 0.6215451215451215,
+        "recall_high": 0.5338195338195338,
+        "scenario": "principal",
+        "stage": "exterior_3",
+        "threshold": "0.55"
+      },
+      "threshold": 0.55
+    }
+  },
+  "reference_inner": {
+    "accuracy": 0.5361785714285714,
+    "fn_high": 3680,
+    "fp_high": 1590,
+    "macro_f1": 0.5376454126029347,
+    "precision_high": 0.675708749745054,
+    "recall_high": 0.47375947375947375
+  },
+  "scores_sha256": "9aa048b7f785f4b334b25783e20dc0eec0eb2b115677e8eb083088a39723c6b1"
+}

@@ -1,0 +1,5 @@
+{
+  "legacy_current_verifiers": "fail on deliberately preserved historical document hashes; isolated revision passes",
+  "native_kernel_shutdown_message_first_run": "ZMQ Connection reset by peer 10054 observed once; runner exited zero and all notebook cells completed. Subsequent directory execution completed.",
+  "notebook_cell_errors": 0
+}

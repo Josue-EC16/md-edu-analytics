@@ -1,0 +1,197 @@
+{
+  "experiment_id": "ac56acd954f89171",
+  "frozen_sha256": "2d8f1437c942de06e29ebd26b032234ac9d359769bf02fbe5668e9f4112531bd",
+  "historical_test_reused_for_candidates": false,
+  "kmeans": {
+    "fit_rows": 50000,
+    "fit_seconds": 9.6172018999996,
+    "high_profile": 1,
+    "high_profile_percent_all_high": 46.840714342916634,
+    "high_profile_percent_total": 19.53,
+    "k": 3,
+    "metrics": {
+      "calinski_harabasz": 11409.27890242729,
+      "davies_bouldin": 1.8328916762831076,
+      "inertia": 205988.09536381168,
+      "iterations": 13,
+      "k": 3,
+      "silhouette_sample": 0.16315543613121794
+    },
+    "n_init": 20,
+    "profile_high_n": 5849,
+    "profile_n": 9765,
+    "reason": "Perfiles descriptivos interpretables y estables; separación limitada y meta silhouette incumplida.",
+    "sample_rows": 10000,
+    "sample_seed": 0,
+    "scope": "CSV completo retrospectivo; no predictor ni diagnóstico; no se incorpora al clasificador",
+    "seed": 42,
+    "source_notebook_sha256": "5d14d72610c229f4b8af79c3b5ac491c1b243c2b0f67f415fc6291729fd5c4f2",
+    "stability": [
+      {
+        "ari": 0.9767171125112203,
+        "inertia": 205988.29395832538,
+        "seed": 1
+      },
+      {
+        "ari": 0.9813349330116136,
+        "inertia": 205987.90767330097,
+        "seed": 7
+      },
+      {
+        "ari": 0.9787783517800221,
+        "inertia": 205988.0657760602,
+        "seed": 99
+      }
+    ],
+    "target_silhouette_gt060_met": false,
+    "variables": [
+      "Weekly_GenAI_Hours",
+      "Traditional_Study_Hours",
+      "Perceived_AI_Dependency",
+      "Anxiety_Level_During_Exams",
+      "Skill_Retention_Score",
+      "Post_Semester_GPA"
+    ],
+    "verdict": "Aprobado con restricciones"
+  },
+  "message": "Sin mejora aceptable bajo los criterios establecidos.",
+  "models": {
+    "arbol": {
+      "evaluated_model": "principal/confirmacion/evaluados/arbol.joblib",
+      "evaluated_model_sha256": "0240b47ac57cb2dae40c7dc58436bee813d70911e9c603824c61a84d38beaad6",
+      "external_confirmation": "pending",
+      "institutional_use": false,
+      "internal_criteria_met": false,
+      "refitted_export": null,
+      "role": "principal",
+      "settings": {
+        "config_key": "b4b809e187e4f6576568",
+        "configurations": 120,
+        "feasible_inner": false,
+        "params": {
+          "ccp_alpha": 0.0001,
+          "class_weight": {
+            "High": 1.25,
+            "Low": 1.0,
+            "Medium": 1.0
+          },
+          "criterion": "entropy",
+          "max_depth": 5,
+          "max_features": null,
+          "min_samples_leaf": 50,
+          "min_samples_split": 10
+        },
+        "scores": {
+          "accuracy": 0.5244,
+          "complexity": [
+            5.0,
+            63.0,
+            32.0
+          ],
+          "config_key": "b4b809e187e4f6576568",
+          "converged": true,
+          "f1_high": 0.5702561551852773,
+          "f1_low": 0.5195964799313157,
+          "f1_medium": 0.5039678651905555,
+          "f2_high": 0.5419906871203347,
+          "family": "arbol",
+          "feasible": false,
+          "fit_seconds_new": 0.32951580000008107,
+          "fn_high": 4155,
+          "fp_high": 2757,
+          "level": "local",
+          "macro_f1": 0.5312735001023828,
+          "params": "{\"ccp_alpha\":0.0001,\"class_weight\":{\"High\":1.25,\"Low\":1.0,\"Medium\":1.0},\"criterion\":\"entropy\",\"max_depth\":5,\"max_features\":null,\"min_samples_leaf\":50,\"min_samples_split\":10}",
+          "precision_high": 0.6245403785918562,
+          "precision_low": 0.5112781954887218,
+          "precision_medium": 0.4877370417193426,
+          "recall_high": 0.5246539297563207,
+          "recall_low": 0.5281899109792285,
+          "recall_medium": 0.5213161272886967,
+          "reused": false,
+          "scenario": "principal",
+          "stage": "seleccion_final",
+          "threshold": null
+        },
+        "threshold": null
+      },
+      "targets": {
+        "macro_f1_078": false,
+        "recall_high_085": false
+      },
+      "verdict": "No aprobado"
+    },
+    "logistica": {
+      "evaluated_model": "principal/confirmacion/evaluados/logistica.joblib",
+      "evaluated_model_sha256": "bd2ad437d3dce3f50aa8d34a0519cd05ed67f410344f9a11ce082383fb962a37",
+      "external_confirmation": "pending",
+      "institutional_use": false,
+      "internal_criteria_met": false,
+      "refitted_export": null,
+      "role": "secundario",
+      "settings": {
+        "config_key": "c9e3e08c1c3961f875d5",
+        "configurations": 120,
+        "feasible_inner": true,
+        "params": {
+          "C": 10.0,
+          "class_weight": {
+            "High": 2.0,
+            "Low": 1.0,
+            "Medium": 1.0
+          }
+        },
+        "scores": {
+          "accuracy": 0.5320285714285714,
+          "complexity": [
+            10.0
+          ],
+          "config_key": "c9e3e08c1c3961f875d5",
+          "converged": true,
+          "f1_high": 0.5809079638703584,
+          "f1_low": 0.517250821467689,
+          "f1_medium": 0.5158432052393336,
+          "f2_high": 0.5699457856447802,
+          "family": "logistica",
+          "feasible": true,
+          "fit_seconds_new": 0.0,
+          "fn_high": 3821,
+          "fp_high": 3278,
+          "level": "broad",
+          "macro_f1": 0.5380006635257937,
+          "params": "{\"C\":10.0,\"class_weight\":{\"High\":2.0,\"Low\":1.0,\"Medium\":1.0}}",
+          "precision_high": 0.6001463771651623,
+          "precision_low": 0.5420891524775205,
+          "precision_medium": 0.49143626131636897,
+          "recall_high": 0.5628646607939595,
+          "recall_low": 0.49458893349624716,
+          "recall_medium": 0.542801162083643,
+          "reused": true,
+          "scenario": "principal",
+          "stage": "seleccion_final",
+          "threshold": 0.52
+        },
+        "threshold": 0.52
+      },
+      "targets": {
+        "macro_f1_078": false,
+        "recall_high_085": false
+      },
+      "verdict": "No aprobado"
+    }
+  },
+  "no_automatic_logistic_substitution": true,
+  "no_ensemble": true,
+  "official_criteria": {
+    "macro_f1_loss_max": 0.005,
+    "precision_high_min": 0.6,
+    "recall_high_strict_improvement": true,
+    "requires": [
+      "full-training feasible inner selection",
+      "aggregate outer OOF",
+      "fixed historical validation"
+    ],
+    "tolerance": 1e-12
+  },
+  "previous_experiment": "4eed4b60785c35d4"
+}

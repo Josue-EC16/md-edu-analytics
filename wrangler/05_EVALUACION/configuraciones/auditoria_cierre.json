@@ -1,0 +1,34 @@
+{
+  "commit_before": "fa714b73bea68f6994627c90b4bec9f49d311727",
+  "committed_or_pushed": false,
+  "created_count": 1692,
+  "git_index_modified": false,
+  "historical_manifests_unchanged": true,
+  "historical_reference_drift_after_documentation_updates": [
+    {
+      "file": "README.md",
+      "issue": "later_revision"
+    },
+    {
+      "file": "docs/INFORMACION_GENERAL_PROYECTO_EDUANALYTICS.md",
+      "issue": "later_revision"
+    },
+    {
+      "file": "docs/ENTORNO_PROYECTO.md",
+      "issue": "later_revision"
+    }
+  ],
+  "new_documentary_revisions": [
+    "README.md",
+    "docs/INFORMACION_GENERAL_PROYECTO_EDUANALYTICS.md",
+    "docs/ENTORNO_PROYECTO.md",
+    "docs/notebook_eduanalytics_md.ipynb",
+    ".gitattributes"
+  ],
+  "tracked_modified": [
+    ".gitattributes",
+    "README.md",
+    "docs/notebook_eduanalytics_md.ipynb",
+    "wrangler/04_MODELADO/01_regresion_logistica.ipynb"
+  ]
+}

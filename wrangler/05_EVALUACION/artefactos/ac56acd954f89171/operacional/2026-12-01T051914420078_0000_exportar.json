@@ -1,0 +1,10 @@
+{
+  "args": [
+    "exportar"
+  ],
+  "finished_utc": "2026-12-01T05:19:16.234491+00:00",
+  "stage": "exportar",
+  "started_utc": "2026-12-01T05:19:14.420078+00:00",
+  "success": true,
+  "wall_seconds": 1.8153339000000415
+}

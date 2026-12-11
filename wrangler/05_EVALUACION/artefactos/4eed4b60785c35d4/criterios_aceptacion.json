@@ -1,0 +1,16 @@
+{
+  "acceptance": {
+    "approval_requires": "outer aggregate and fixed validation and full-training feasible selection",
+    "comparator": "historical logistic C100/no weights, refitted on same rows",
+    "macro_f1_loss_max": 0.0,
+    "precision_high_min": 0.6,
+    "recall_high_strict_improvement": true,
+    "tolerance": 1e-12
+  },
+  "declared_targets": {
+    "macro_f1": 0.78,
+    "provenance": "User declared now; not retroactively attributed to Phase 1",
+    "recall_high": 0.85,
+    "silhouette_gt": 0.6
+  }
+}

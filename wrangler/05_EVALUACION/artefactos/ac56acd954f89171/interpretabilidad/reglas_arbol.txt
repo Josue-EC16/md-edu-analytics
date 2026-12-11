@@ -1,0 +1,94 @@
+|--- numericas__Weekly_GenAI_Hours <= 10.845000
+|   |--- numericas__Weekly_GenAI_Hours <= 4.045000
+|   |   |--- categoricas__Year_of_Study_Graduate <= 0.500000
+|   |   |   |--- categoricas__Year_of_Study_Freshman <= 0.500000
+|   |   |   |   |--- numericas__Pre_Semester_GPA <= 2.522500
+|   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- numericas__Pre_Semester_GPA >  2.522500
+|   |   |   |   |   |--- class: Low
+|   |   |   |--- categoricas__Year_of_Study_Freshman >  0.500000
+|   |   |   |   |--- numericas__Post_Semester_GPA <= 3.283500
+|   |   |   |   |   |--- class: Low
+|   |   |   |   |--- numericas__Post_Semester_GPA >  3.283500
+|   |   |   |   |   |--- class: Low
+|   |   |--- categoricas__Year_of_Study_Graduate >  0.500000
+|   |   |   |--- numericas__Pre_Semester_GPA <= 2.537500
+|   |   |   |   |--- numericas__Weekly_GenAI_Hours <= 2.935000
+|   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- numericas__Weekly_GenAI_Hours >  2.935000
+|   |   |   |   |   |--- class: High
+|   |   |   |--- numericas__Pre_Semester_GPA >  2.537500
+|   |   |   |   |--- numericas__Perceived_AI_Dependency <= 2.500000
+|   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- numericas__Perceived_AI_Dependency >  2.500000
+|   |   |   |   |   |--- class: Medium
+|   |--- numericas__Weekly_GenAI_Hours >  4.045000
+|   |   |--- categoricas__Year_of_Study_Graduate <= 0.500000
+|   |   |   |--- numericas__Weekly_GenAI_Hours <= 8.215000
+|   |   |   |   |--- numericas__Perceived_AI_Dependency <= 2.500000
+|   |   |   |   |   |--- class: Low
+|   |   |   |   |--- numericas__Perceived_AI_Dependency >  2.500000
+|   |   |   |   |   |--- class: Medium
+|   |   |   |--- numericas__Weekly_GenAI_Hours >  8.215000
+|   |   |   |   |--- numericas__Post_Semester_GPA <= 3.290500
+|   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- numericas__Post_Semester_GPA >  3.290500
+|   |   |   |   |   |--- class: Medium
+|   |   |--- categoricas__Year_of_Study_Graduate >  0.500000
+|   |   |   |--- numericas__Weekly_GenAI_Hours <= 6.625000
+|   |   |   |   |--- numericas__Pre_Semester_GPA <= 3.025500
+|   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- numericas__Pre_Semester_GPA >  3.025500
+|   |   |   |   |   |--- class: Medium
+|   |   |   |--- numericas__Weekly_GenAI_Hours >  6.625000
+|   |   |   |   |--- numericas__Pre_Semester_GPA <= 2.843000
+|   |   |   |   |   |--- class: High
+|   |   |   |   |--- numericas__Pre_Semester_GPA >  2.843000
+|   |   |   |   |   |--- class: Medium
+|--- numericas__Weekly_GenAI_Hours >  10.845000
+|   |--- numericas__Weekly_GenAI_Hours <= 19.515000
+|   |   |--- categoricas__Institutional_Policy_Strict_Ban <= 0.500000
+|   |   |   |--- numericas__Weekly_GenAI_Hours <= 14.935000
+|   |   |   |   |--- categoricas__Year_of_Study_Graduate <= 0.500000
+|   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- categoricas__Year_of_Study_Graduate >  0.500000
+|   |   |   |   |   |--- class: High
+|   |   |   |--- numericas__Weekly_GenAI_Hours >  14.935000
+|   |   |   |   |--- categoricas__Year_of_Study_Freshman <= 0.500000
+|   |   |   |   |   |--- class: High
+|   |   |   |   |--- categoricas__Year_of_Study_Freshman >  0.500000
+|   |   |   |   |   |--- class: Medium
+|   |   |--- categoricas__Institutional_Policy_Strict_Ban >  0.500000
+|   |   |   |--- numericas__Weekly_GenAI_Hours <= 14.325000
+|   |   |   |   |--- categoricas__Year_of_Study_Graduate <= 0.500000
+|   |   |   |   |   |--- class: High
+|   |   |   |   |--- categoricas__Year_of_Study_Graduate >  0.500000
+|   |   |   |   |   |--- class: High
+|   |   |   |--- numericas__Weekly_GenAI_Hours >  14.325000
+|   |   |   |   |--- numericas__Post_Semester_GPA <= 3.111500
+|   |   |   |   |   |--- class: High
+|   |   |   |   |--- numericas__Post_Semester_GPA >  3.111500
+|   |   |   |   |   |--- class: High
+|   |--- numericas__Weekly_GenAI_Hours >  19.515000
+|   |   |--- numericas__Weekly_GenAI_Hours <= 28.900000
+|   |   |   |--- categoricas__Institutional_Policy_Strict_Ban <= 0.500000
+|   |   |   |   |--- categoricas__Year_of_Study_Graduate <= 0.500000
+|   |   |   |   |   |--- class: High
+|   |   |   |   |--- categoricas__Year_of_Study_Graduate >  0.500000
+|   |   |   |   |   |--- class: High
+|   |   |   |--- categoricas__Institutional_Policy_Strict_Ban >  0.500000
+|   |   |   |   |--- numericas__Skill_Retention_Score <= 68.305000
+|   |   |   |   |   |--- class: High
+|   |   |   |   |--- numericas__Skill_Retention_Score >  68.305000
+|   |   |   |   |   |--- class: High
+|   |   |--- numericas__Weekly_GenAI_Hours >  28.900000
+|   |   |   |--- numericas__Weekly_GenAI_Hours <= 39.940001
+|   |   |   |   |--- categoricas__Year_of_Study_Freshman <= 0.500000
+|   |   |   |   |   |--- class: High
+|   |   |   |   |--- categoricas__Year_of_Study_Freshman >  0.500000
+|   |   |   |   |   |--- class: High
+|   |   |   |--- numericas__Weekly_GenAI_Hours >  39.940001
+|   |   |   |   |--- numericas__Traditional_Study_Hours <= 4.705000
+|   |   |   |   |   |--- class: High
+|   |   |   |   |--- numericas__Traditional_Study_Hours >  4.705000
+|   |   |   |   |   |--- class: High
